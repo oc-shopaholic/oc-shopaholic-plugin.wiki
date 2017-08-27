@@ -15,7 +15,6 @@
 Метод применяет фильтр по полю "active" = true для элементов коллекции
 ```php
     $obList = BrandCollection::make([1,2,10,15])->active();
-    $obList;
 ```
 
 ### category($iCategoryID)
