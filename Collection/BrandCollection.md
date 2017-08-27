@@ -1,4 +1,5 @@
 Класс позволяет работать со списками брендов.
+Класс BrandCollection является наследником класса [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection).
 
 ## Список методов:
 ### make($iElementID, $obElement = null)
