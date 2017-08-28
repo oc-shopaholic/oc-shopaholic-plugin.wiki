@@ -2,7 +2,7 @@ The class allows to work with a list of brands.
 The BrandCollection class is derived from [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection).
 The BrandCollection class returns arrays of  [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem) class objects.
 
-## Список методов:
+## Method List:
 ### sort()
 
 Method sorts the elements of a collection by the "sort_order" field.
