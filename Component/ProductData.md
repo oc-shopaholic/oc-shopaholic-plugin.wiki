@@ -1,0 +1,20 @@
+The component allows to work with [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class objects.
+The ProductData class is extended from [ElementData](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementData) class.
+
+Example:
+```twig
+
+{# Get product item with ID = 10 #}
+{% set obProduct = ProductData.get(10) %}
+{% if obProduct.isNotEmpty() %}
+    <div data-id="{{ obProduct.id }}">
+        <h1>{{ obProduct.name }}</h1>
+        {% if obProduct.preview_image is not empty %}
+            <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.alt }}">
+        {% endif %}
+        <span>{{ obProduct.category.name }}</span>
+        <span>{{ obProduct.brand.name }}</span>
+        <div>{{ obProduct.description|raw }}</div>
+    </div>
+{% endif %}
+```
