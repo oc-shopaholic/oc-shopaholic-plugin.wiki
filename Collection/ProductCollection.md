@@ -1,12 +1,17 @@
-The class allows to work with a list of products.
-The ProductCollection class is derived from [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection).
+The class allows to work with a cached list of products.
+The ProductCollection class is extended from [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection) class.
 The ProductCollection class returns arrays of  [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class objects.
 
 ## Method List:
 ### sort($sSorting)
 
 Method sorts the elements of a collection by $sSorting value.
-Available sorting value: 'no', 'price|asc', 'price|desc', 'new', 'popularity|desc' (Work with "Popularity for Shopaholic" plugin).
+Available sorting value:
+  * 'no' - default value
+  * 'price|asc'
+  * 'price|desc'
+  * 'new'
+  * 'popularity|desc' (Available with "Popularity for Shopaholic" plugin).
 ```php
     $obList = ProductCollection::make([1,2,10,15])->sort('price|desc');
 ```
@@ -36,8 +41,9 @@ Method applies a filter by the brand ID.
 
 ### getOfferMinPrice()/getOfferMaxPrice()
 
-Метод возвращает объект класса [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) c минимальной/максимальной
-ценой среди товаров коллекции.
+Method returns object of [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class with min/max price value
+for product collection. 
+
 ```php
     $obList = ProductCollection::make()->active()->category(2);
     $obOfferMinPrice = $obList->getOfferMinPrice();
