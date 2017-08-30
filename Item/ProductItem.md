@@ -1,7 +1,7 @@
 The class allows to work with a cached array of [Product](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Product.php) model.
 The ProductItem class is extended from [ElementItem](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementItem) class.
 
-##Field list
+## Field list
   * (int) **id**
   * (string) **name**
   * (string) **slug**
