@@ -10,8 +10,6 @@ The BrandItem class is extended from [ElementItem](https://github.com/lovata/oc-
   * (array)         **preview_image** - array with file data ([see](https://github.com/kharanenka/oc-data-file-model)).
   * (string)        **description**
   * (array)         **images** - array with file list ([see](https://github.com/kharanenka/oc-data-file-model)).
-
-  
   * (int)           **nest_depth**
   * (int)           **product_count**
   * (int)           **parent_id**
