@@ -12,8 +12,13 @@ Example:
         {% if obProduct.preview_image is not empty %}
             <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.alt }}">
         {% endif %}
-        <span>{{ obProduct.category.name }}</span>
-        <span>{{ obProduct.brand.name }}</span>
+        <span>Category: {{ obProduct.category.name }}</span>
+        <span>Brand: {{ obProduct.brand.name }}</span>
+        <span>Brand: {{ obProduct.brand.name }}</span>
+        {% set obOffer = obProduct.offer.first() %}
+        {% if obOffer.isNotEmpty()%}  
+            <span>Price: {{ obOffer.price }} {{ obOffer.currency }}</span>
+        {% endif %}
         <div>{{ obProduct.description|raw }}</div>
     </div>
 {% endif %}

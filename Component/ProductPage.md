@@ -1,0 +1,26 @@
+The component allows to work with [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class objects.
+The ProductPage class is extended from [ElementPage](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementPage) class.
+
+Example:
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    {% if obProduct.preview_image is not empty %}
+        <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.alt }}">
+    {% endif %}
+    <span>Category: {{ obProduct.category.name }}</span>
+    <span>Brand: {{ obProduct.brand.name }}</span>
+    <span>Brand: {{ obProduct.brand.name }}</span>
+    {% set obOffer = obProduct.offer.first() %}
+    {% if obOffer.isNotEmpty()%}  
+        <span>Price: {{ obOffer.price }} {{ obOffer.currency }}</span>
+    {% endif %}
+    <div>{{ obProduct.description|raw }}</div>
+</div>
+```
