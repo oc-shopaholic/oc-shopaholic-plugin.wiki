@@ -15,8 +15,8 @@ Example:
         <div>{{ obCategory.description|raw }}</div>
         {% if obCategory.children.isNotEmpty() %}
             <ul>
-                {% for obChildCategory in obCategory %}
-                <li>{{ obChildCategory.name }}</li>
+                {% for obChildCategory in obCategory.children %}
+                    <li>{{ obChildCategory.name }}</li>
                 {% endif %}
             </ul>
         {% endif%}

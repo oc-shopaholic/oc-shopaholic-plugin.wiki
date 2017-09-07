@@ -1,4 +1,4 @@
-The class allows to work with a cached array of [Category](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Category.php) model.
+The class allows to work with a cached data array of [Category](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Category.php) model.
 The CategoryItem class is extended from [ElementItem](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementItem) class.
 
 ## Field list
@@ -14,5 +14,5 @@ The CategoryItem class is extended from [ElementItem](https://github.com/lovata/
   * (int) **product_count**
   * (int) **parent_id**
   * [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem) **parent** - object of parent category
-  * (array) **children_id_list** - array with children category ID list
-  * [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection) **children** - collection with children category
+  * (array) **children_id_list** - array with **active** children category ID list
+  * [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection) **children** - collection with **active** children category

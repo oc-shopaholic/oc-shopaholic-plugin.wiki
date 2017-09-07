@@ -5,7 +5,7 @@ The CategoryCollection class returns arrays of  [CategoryItem](https://github.co
 ## Method List:
 ### tree()
 
-Method returns category list of top level.
+Method returns category list of top level. Method returns only active categories.
 ```php
     $obList = CategoryCollection::make()->tree();
 ```

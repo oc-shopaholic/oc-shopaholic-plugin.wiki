@@ -1,0 +1,77 @@
+The component allows to work with [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class objects.
+Component apply sorting of collection with default  value or request value with key **sort**.
+You can set default sorting in component settings.
+
+## Method list
+
+### make($arElementIDList = null)
+Example:
+
+Get product collection, apply filter by active flag and category ID.
+```twig
+
+{% set obCategory = CategoryPage.get() %}
+
+{% set obProductList = ProductList.make().active().category(obCategory.id) %}
+{% if obProductList.isNotEmpty() %}
+    <div class="product-list-wrapper">
+        {% for obProduct in obProductList %}
+            <div data-id="{{ obProduct.id }}">
+                <h1>{{ obProduct.name }}</h1>
+                {% if obProduct.preview_image is not empty %}
+                    <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.alt }}">
+                {% endif %}
+                <div>{{ obProduct.preview_text }}</div>
+            </div>
+        {% endfor %}
+    </div>
+{% endif %}
+```
+
+Get product collection, apply filter by active flag and category ID + [Pagination](https://github.com/lovata/oc-toolbox-plugin/wiki/Components#pagination) component.
+```twig
+
+{% set obCategory = CategoryPage.get() %}
+
+{# Get product collection #}
+{% set obProductList = ProductList.make().active().category(obCategory.id) %}
+
+{# Get array with pagination buttons #}
+{% set iPage = Pagination.getPageFromRequest() %}
+{% set arPaginationList = Pagination.get(iPage, obProductList.count()) %}
+
+{# Apply pagination to product collection and get array with product items #}
+{% set arProductList = obProductList.page(iPage) %}
+
+{% if arProductList is not empty %}
+
+    {# Render product list #}
+    <div class="product-list-wrapper">
+        {% for obProduct in obProductList %}
+            <div data-id="{{ obProduct.id }}">
+                <h1>{{ obProduct.name }}</h1>
+                {% if obProduct.preview_image is not empty %}
+                    <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.alt }}">
+                {% endif %}
+                <div>{{ obProduct.preview_text }}</div>
+            </div>
+        {% endfor %}
+    </div>
+    
+    {# Render pagination buttons #}
+    {% if arPaginationList is not empty %}
+        {% for arPagination in arPaginationList %}
+            <a href="/{{ arPagination.value }}" class="{{ arPagination.class }}">{{ arPagination.name }}</a>
+        {% endfor %}
+    {% endif %}
+{% endif %}
+```
+
+### getAvailableSorting()
+Get array with available sorting keys ([see](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection#sortssorting)).
+
+### getSorting()
+Get active sorting key value.
+
+### onAjaxRequest()
+Empty method for ajax request.

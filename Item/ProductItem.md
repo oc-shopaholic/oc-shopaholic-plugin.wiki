@@ -1,4 +1,4 @@
-The class allows to work with a cached array of [Product](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Product.php) model.
+The class allows to work with a cached data array of [Product](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Product.php) model.
 The ProductItem class is extended from [ElementItem](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementItem) class.
 
 ## Field list
@@ -14,5 +14,5 @@ The ProductItem class is extended from [ElementItem](https://github.com/lovata/o
   * [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem) category
   * (int) **brand_id**
   * [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem) brand
-  * (array) **offer_id_list** - active offer ID list
-  * ([OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)) **offer**
+  * (array) **offer_id_list** - **active** offer ID list
+  * ([OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)) **offer** - collection with **active** offers

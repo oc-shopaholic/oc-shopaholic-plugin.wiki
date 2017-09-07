@@ -42,7 +42,7 @@ Method applies a filter by the brand ID.
 ### getOfferMinPrice()/getOfferMaxPrice()
 
 Method returns object of [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class with min/max price value
-for product collection. 
+for product collection. Method returns only active offer.
 
 ```php
     $obList = ProductCollection::make()->active()->category(2);
