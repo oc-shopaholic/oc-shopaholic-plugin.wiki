@@ -1,5 +1,4 @@
 * Components
-  * [Breadcrumbs](https://github.com/lovata/oc-shopaholic-plugin/wiki/Breadcrumbs)
   * [BrandData](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandData)
   * [BrandPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandPage)
   * [BrandList](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandList)
@@ -9,6 +8,7 @@
   * [ProductData](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductData)
   * [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage)
   * [ProductList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductList)
+  * [Breadcrumbs](https://github.com/lovata/oc-shopaholic-plugin/wiki/Breadcrumbs)
 * Models
   * [Brand](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandModel)
   * [Category](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryModel)
