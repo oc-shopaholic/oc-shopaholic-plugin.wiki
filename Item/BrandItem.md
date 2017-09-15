@@ -1,4 +1,4 @@
-The class allows to work with a cached data array of [Brand](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Brand.php) model.
+The class allows to work with a cached data array of [Brand](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandModel) model.
 The BrandItem class is extended from [ElementItem](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementItem) class.
 
 ## Field list

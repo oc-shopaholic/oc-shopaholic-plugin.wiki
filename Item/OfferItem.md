@@ -1,4 +1,4 @@
-The class allows to work with a cached data array of [Offer](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Offer.php) model.
+The class allows to work with a cached data array of [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel) model.
 The OfferItem class is extended from [ElementItem](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementItem) class.
 
 ## Field list
