@@ -12,3 +12,55 @@ The PropertyItem class is extended from [ElementItem](https://github.com/lovata/
   * (int) **measure_id**
   * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem) **measure**
   * [PropertyValueCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueCollection) **property_value**
+  
+## Method list
+
+### hasValue()
+Return true, if property has not empty value.
+
+**Example**
+  1. Render category property list.
+  
+```twig
+[CategoryPage]
+slug = "{{ :slug }}"
+==
+
+{# Get category item #}
+{% set obCategory = CategoryPage.get() %}
+<div data-id="{{ obCategory.id }}">
+    <h1>{{ obCategory.name }}</h1>
+    {# Get proeprty list for category #}
+    {% set obPropertyList = obCategory.product_property %}
+    {% if obPropertyList.isNotEmpty == true %}
+        <ul>
+            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
+                <li>{{ obProeprty.name }}</li>
+            {% endif%}
+        </ul>
+    {% endif %}
+</div>
+```
+
+  2. Render product property list.
+  
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    {# Get proeprty list for product #}
+    {% set obPropertyList = obProduct.property %}
+    {% if obPropertyList.isNotEmpty == true %}
+        <ul>
+            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
+                <li>{{ obProeprty.name }}</li>
+            {% endif%}
+        </ul>
+    {% endif %}
+</div>
+```
