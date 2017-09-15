@@ -16,15 +16,15 @@
   * [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel)
 * Items
   * Shopaholic plugin
-    * [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem)
-    * [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem)
-    * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
-    * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
+  * [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem)
+  * [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem)
+  * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
+  * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
   * Properties for Shopaholic plugin
-    * [GroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/GroupItem)
-    * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem)
-    * [PropertyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyItem)
-    * [PropertyValueItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueItem)
+  * [GroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/GroupItem)
+  * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem)
+  * [PropertyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyItem)
+  * [PropertyValueItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueItem)
 * Collections
   * [BrandCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandCollection)
   * [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection)
