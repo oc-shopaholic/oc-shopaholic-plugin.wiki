@@ -1,3 +1,5 @@
+# BrandList component
+
 The component allows to work with [BrandCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandCollection) class objects.
 
 ## Method list
