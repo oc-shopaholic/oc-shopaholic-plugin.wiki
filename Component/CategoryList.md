@@ -1,3 +1,5 @@
+# CategoryList component
+
 The component allows to work with [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection) class objects.
 
 ## Method list
