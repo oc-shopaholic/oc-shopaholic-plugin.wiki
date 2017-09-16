@@ -4,7 +4,7 @@ The component allows to work with [BrandItem](https://github.com/lovata/oc-shopa
 
 The BrandData class is extended from [ElementData](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementData) class.
 
-Example usage:
+Usage example:
 ```twig
 
 {# Get brand item with ID = 10 #}
