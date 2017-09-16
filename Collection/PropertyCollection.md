@@ -1,6 +1,11 @@
+# PropertyCollection class
+
 The class allows to work with a cached list of properties.
-PropertyCollection class is available in [Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic) plugin.
+
+PropertyCollection class is available in **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin.
+
 The PropertyCollection class is extended from [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection) class.
+
 The PropertyCollection class returns arrays of  [PropertyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyItem) class objects.
 
 ## Method List:
