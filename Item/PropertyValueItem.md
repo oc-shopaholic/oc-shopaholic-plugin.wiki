@@ -1,5 +1,9 @@
-PropertyValueItem class is available in [Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic) plugin.
+# PropertyValueItem class
+
+PropertyValueItem class is available in **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin.
+
 The class allows to work with a cached data array of [PropertyValue](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueModel) model.
+
 The PropertyValueItem class is extended from [ElementItem](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementItem) class.
 
 ## Field list
