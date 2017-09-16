@@ -1,5 +1,9 @@
+# ProductCollection class
+
 The class allows to work with a cached list of products.
+
 The ProductCollection class is extended from [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection) class.
+
 The ProductCollection class returns arrays of  [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class objects.
 
 ## Method List:
