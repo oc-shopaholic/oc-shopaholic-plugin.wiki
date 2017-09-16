@@ -1,5 +1,9 @@
-PropertyItem class is available in [Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic) plugin.
+# PropertyItem class
+
+PropertyItem class is available in **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin.
+
 The class allows to work with a cached data array of [Property](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyModel) model.
+
 The PropertyItem class is extended from [ElementItem](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementItem) class.
 
 ## Field list
