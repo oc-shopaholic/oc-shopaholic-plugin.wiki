@@ -1,5 +1,6 @@
-The component allows to work with [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class objects.
-Component apply sorting of collection with default  value or request value with key **sort**.
+# ProductList component
+
+The component allows to work with [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class objects. Component apply sorting of collection with default  value or request value with key **sort**.
 You can set default sorting in component settings.
 
 ## Method list
