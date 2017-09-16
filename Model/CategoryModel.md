@@ -1,6 +1,4 @@
 # Category model
-
-## Description
 Category model has **relation** with
 [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel) model.
 
