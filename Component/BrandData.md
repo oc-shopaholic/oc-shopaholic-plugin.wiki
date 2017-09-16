@@ -1,4 +1,4 @@
-# BrandData class
+# BrandData component
 
 The component allows to work with [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem) class objects.
 
