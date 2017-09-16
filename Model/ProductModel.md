@@ -1,3 +1,7 @@
+# Product model
+
+## Description
+
 [Product](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Product.php) model has relation with
 [Brand](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Brand.php),
 [Category](https://github.com/lovata/oc-shopaholic-plugin/blob/master/models/Category.php),

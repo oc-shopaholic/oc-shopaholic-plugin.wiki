@@ -1,3 +1,7 @@
+# PropertyValue model
+
+## Description
+
 PropertyValue model is available in [Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic) plugin.
 PropertyValue model has relation with [Category](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryModel) model,
 [Property](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyModel) model.

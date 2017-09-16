@@ -1,3 +1,7 @@
+# Group model
+
+## Description
+
 Group model is available in [Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic) plugin.
 Group model used in relation between [Category](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryModel) model
 and [Property](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyModel).

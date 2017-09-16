@@ -1,3 +1,7 @@
+# Property model
+
+## Description
+
 Property model is available in [Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic) plugin.
 Property model has relation with [Category](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryModel) model.
 You can set relation between properties and category for [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel) model
