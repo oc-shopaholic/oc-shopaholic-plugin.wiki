@@ -1,7 +1,10 @@
+# BrandData class
+
 The component allows to work with [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem) class objects.
+
 The BrandData class is extended from [ElementData](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementData) class.
 
-Example:
+Example usage:
 ```twig
 
 {# Get brand item with ID = 10 #}
