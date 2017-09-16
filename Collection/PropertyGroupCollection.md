@@ -1,6 +1,11 @@
+# GroupCollection class
+
 The class allows to work with a cached list of property groups.
-GroupCollection class is available in [Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic) plugin.
+
+GroupCollection class is available in **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin.
+
 The GroupCollection class is extended from [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection) class.
+
 The GroupCollection class returns arrays of  [GroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupItem) class objects.
 
 ## Method List:
