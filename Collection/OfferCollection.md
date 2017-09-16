@@ -1,5 +1,9 @@
+# OfferCollection class
+
 The class allows to work with a cached list of offers.
+
 The OfferCollection class is extended from [ElementCollection](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementCollection) class.
+
 The OfferCollection class returns arrays of  [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class objects.
 
 ## Method List:
