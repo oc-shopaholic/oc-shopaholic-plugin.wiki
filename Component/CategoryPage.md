@@ -1,7 +1,10 @@
+# CategoryPage component
+
 The component allows to work with [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem) class objects.
+
 The CategoryPage class is extended from [ElementPage](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementPage) class.
 
-Example:
+Usage example:
 ```twig
 [CategoryPage]
 slug = "{{ :slug }}"
