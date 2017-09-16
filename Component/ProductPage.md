@@ -1,7 +1,10 @@
+# ProductPage component
+
 The component allows to work with [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class objects.
+
 The ProductPage class is extended from [ElementPage](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementPage) class.
 
-Example:
+Usage example:
 ```twig
 [ProductPage]
 slug = "{{ :slug }}"
