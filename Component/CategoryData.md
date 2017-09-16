@@ -1,7 +1,10 @@
+# CategoryData component
+
 The component allows to work with [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem) class objects.
+
 The CategoryData class is extended from [ElementData](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementData) class.
 
-Example:
+Usage example:
 ```twig
 
 {# Get category item with ID = 10 #}
