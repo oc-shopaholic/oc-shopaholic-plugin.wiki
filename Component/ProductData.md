@@ -1,7 +1,10 @@
+# ProductData component
+
 The component allows to work with [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class objects.
+
 The ProductData class is extended from [ElementData](https://github.com/lovata/oc-toolbox-plugin/wiki/ElementData) class.
 
-Example:
+Usage example:
 ```twig
 
 {# Get product item with ID = 10 #}
