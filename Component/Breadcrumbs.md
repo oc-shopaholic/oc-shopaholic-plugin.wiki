@@ -1,3 +1,5 @@
+# Breadcrumbs component
+
 The component helps to render catalog breadcrumbs.
 
 ## Method list
