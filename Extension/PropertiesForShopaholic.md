@@ -1,9 +1,9 @@
 # Properties for Shopaholic plugin
 
 **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin adds fields to
-**[CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem)**,
-**[ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)**,
-**[OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)** classes.
+[CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem),
+[ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem),
+[OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) classes.
 
 * Models
   * [Group](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupModel)
