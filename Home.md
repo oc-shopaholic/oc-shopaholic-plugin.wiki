@@ -1,3 +1,5 @@
+# Shopaholic plugin
+
 * Components
   * Shopaholic plugin
   * [BrandData](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandData)
@@ -42,3 +44,5 @@
   * [GroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupCollection)
   * [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
   * [PropertyValueCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueCollection)
+* Extensions
+  * [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic)
