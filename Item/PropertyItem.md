@@ -34,7 +34,7 @@ slug = "{{ :slug }}"
 {% set obCategory = CategoryPage.get() %}
 <div data-id="{{ obCategory.id }}">
     <h1>{{ obCategory.name }}</h1>
-    {# Get proeprty list for category #}
+    {# Get products proeprty list for category #}
     {% set obPropertyList = obCategory.product_property %}
     {% if obPropertyList.isNotEmpty == true %}
         <ul>
