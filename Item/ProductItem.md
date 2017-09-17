@@ -19,3 +19,34 @@ The ProductItem class is extended from [ElementItem](https://github.com/lovata/o
   * [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem) brand
   * (array) **offer_id_list** - **active** offer ID list
   * ([OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)) **offer** - collection with **active** offers
+  
+## Plugin extension "Properties for shopaholic"
+
+**[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin adds fields:
+  * ([PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)) property
+  
+"property" field in ProductItem object returns [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
+object with sorted active properties for this product.
+
+**Example**
+  
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    {# Get list of proeprties for product #}
+    {% set obPropertyList = obProduct.property %}
+    {% if obPropertyList.isNotEmpty == true %}
+        <ul>
+            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
+                <li>{{ obProeprty.name }}</li>
+            {% endif%}
+        </ul>
+    {% endif %}
+</div>
+```

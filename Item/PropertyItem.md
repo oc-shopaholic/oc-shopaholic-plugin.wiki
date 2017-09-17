@@ -57,7 +57,7 @@ slug = "{{ :slug }}"
 {% set obProduct = ProductPage.get() %}
 <div data-id="{{ obProduct.id }}">
     <h1>{{ obProduct.name }}</h1>
-    {# Get proeprty list for product #}
+    {# Get list of proeprties for product #}
     {% set obPropertyList = obProduct.property %}
     {% if obPropertyList.isNotEmpty == true %}
         <ul>

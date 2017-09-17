@@ -21,3 +21,36 @@ The OfferItem class is extended from [ElementItem](https://github.com/lovata/oc-
   * (float) **old_price_value** - float old price value (**1710.65**)
   * (string) **currency** - currency value from settings
   * (int) **quantity**
+  
+## Plugin extension "Properties for shopaholic"
+
+**[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin adds fields:
+  * ([PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)) property
+  
+"property" field in OfferItem object returns [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
+object with sorted active properties for this offer.
+
+**Example**
+  
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    {# Get first offer #}
+    {% set obOffer = obProduct.offer.first() %}
+    {# Get list of proeprties for offer #}
+    {% set obPropertyList = obOffer.property %}
+    {% if obPropertyList.isNotEmpty == true %}
+        <ul>
+            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
+                <li>{{ obProeprty.name }}</li>
+            {% endif%}
+        </ul>
+    {% endif %}
+</div>
+```
