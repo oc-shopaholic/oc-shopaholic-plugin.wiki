@@ -25,3 +25,16 @@ Method applies a filter to the field "active" = true  for the elements of a coll
 ```php
     $obList = OfferCollection::make([1,2,10,15])->active();
 ```
+
+## Plugin extension "Filter for shopaholic"
+
+**[Filter for Shopaholic](http://octobercms.com/plugin/lovata-filtershopaholic)** plugin adds methods:
+
+### filterByPrice($fStartPrice, $fStopPrice)
+
+Method applies a filter by range of price value from $fStartPrice to $fStopPrice.
+If $fStartPrice has empty value, then method applies a filter by range of price value from 0 to $fStopPrice.
+If $fStopPrice has empty value, then method applies a filter by range of price value from $fStartPrice.
+If $fStopPrice and $fStartPrice has empty value, then method isn't  apply a filter by range of price value.
+
+### filterByProperty($arFilterList, $obPropertyList)

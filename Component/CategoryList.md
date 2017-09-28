@@ -5,7 +5,7 @@ The component allows to work with [CategoryCollection](https://github.com/lovata
 ## Method list
 
 ### make($arElementIDList = null)
-Example:
+**Example: render of category list**
 
 Get category tree, usage for render category menu.
 ```twig

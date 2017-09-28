@@ -30,7 +30,7 @@ The OfferItem class is extended from [ElementItem](https://github.com/lovata/oc-
 "property" field in OfferItem object returns [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
 object with sorted active properties for this offer.
 
-**Example**
+**Example: render of property list for offer**
   
 ```twig
 [ProductPage]

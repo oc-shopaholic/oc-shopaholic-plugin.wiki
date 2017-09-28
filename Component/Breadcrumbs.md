@@ -5,7 +5,7 @@ The component helps to render catalog breadcrumbs.
 ## Method list
 
 ### getByCategoryID($iCategoryID)
-Example:
+**Example: render ob breadcrumbs for category page**
 
 The method helps to render breadcrumbs list of category page.
 The method returns with breadcrumbs items (field list: id, name, slug, active).
@@ -29,7 +29,7 @@ The method returns with breadcrumbs items (field list: id, name, slug, active).
 ```
 
 ### getByProductID($iProductID)
-Example:
+**Example: render ob breadcrumbs for product page**
 
 The method helps to render breadcrumbs list of product page.
 The method returns array with breadcrumbs items (field list: id, name, slug, active).

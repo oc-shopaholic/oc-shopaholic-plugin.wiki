@@ -5,7 +5,7 @@ The component allows to work with [BrandCollection](https://github.com/lovata/oc
 ## Method list
 
 ### make($arElementIDList = null)
-Example:
+**Example: render brand list**
 
 Get brand collection, apply sorting + filter by active flag
 ```twig

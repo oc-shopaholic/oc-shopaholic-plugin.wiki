@@ -22,7 +22,7 @@ The PropertyItem class is extended from [ElementItem](https://github.com/lovata/
 ### hasValue()
 Return true, if property has not empty value.
 
-**Example**
+**Example:  render of property list**
   1. Render category property list.
   
 ```twig

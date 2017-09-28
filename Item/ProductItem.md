@@ -28,7 +28,7 @@ The ProductItem class is extended from [ElementItem](https://github.com/lovata/o
 "property" field in ProductItem object returns [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
 object with sorted active properties for this product.
 
-**Example**
+**Example: render of property list for product**
   
 ```twig
 [ProductPage]

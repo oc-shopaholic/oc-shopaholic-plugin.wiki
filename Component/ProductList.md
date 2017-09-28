@@ -6,7 +6,7 @@ You can set default sorting in component settings.
 ## Method list
 
 ### make($arElementIDList = null)
-Example:
+**Example: render of product list**
 
 Get product collection, apply filter by active flag and category ID.
 ```twig

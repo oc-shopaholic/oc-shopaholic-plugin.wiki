@@ -31,7 +31,7 @@ The CategoryItem class is extended from [ElementItem](https://github.com/lovata/
 "product_property" and "offer_property" fields in CategoryItem object returns [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
 object with sorted active properties for this category.
 
-**Example**
+**Example: render of property list for category**
   
 ```twig
 [CategoryPage]
@@ -64,7 +64,7 @@ slug = "{{ :slug }}"
 object with sorted active properties for this category. Property collection object has elements with properties, enabled how filters.
 "product_filter_property" and "offer_filter_property" fields helps render filter panel by properties of products or offers.
 
-**Example render filter panel**
+**Example: render of filter panel for category**
   
 ```twig
 [CategoryPage]
