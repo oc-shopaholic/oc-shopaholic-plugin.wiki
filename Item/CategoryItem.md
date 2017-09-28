@@ -47,9 +47,65 @@ slug = "{{ :slug }}"
     {% if obPropertyList.isNotEmpty == true %}
         <ul>
             {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
-                <li>{{ obProeprty.name }}</li>
-            {% endif%}
+                <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
+            {% endfor %}
         </ul>
+    {% endif %}
+</div>
+```
+
+## Plugin extension "Filter for shopaholic"
+
+**[Filter for Shopaholic](http://octobercms.com/plugin/lovata-filtershopaholic)** plugin adds fields:
+  * ([FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)) product_filter_property
+  * ([FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)) offer_filter_property
+  
+"product_filter_property" and "offer_filter_property" fields in CategoryItem object returns [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
+object with sorted active properties for this category. Property collection object has elements with properties, enabled how filters.
+"product_filter_property" and "offer_filter_property" fields helps render filter panel by properties of products or offers.
+
+**Example render filter panel**
+  
+```twig
+[CategoryPage]
+slug = "{{ :slug }}"
+==
+
+{# Get category item #}
+{% set obCategory = CategoryPage.get() %}
+<div data-id="{{ obCategory.id }}">
+    <h1>{{ obCategory.name }}</h1>
+    {# Get products proeprty list for category, enabled how filters #}
+    {% set obPropertyList = obCategory.product_filter_property %}
+    {% if obPropertyList.isNotEmpty == true %}
+        {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
+            
+            {# Render filter name #}
+            <div>{{ obPropertyList.getFilterName(obProeprty.id) }}</div>
+            
+            {# Get filter type #}
+            {% set sFilterType = obPropertyList.getFilterType(obProeprty.id) %}
+            
+            {# Get proeprty value list #}
+            {% set obPropertyValueList = obProeprty.property_value.sort().unique().notEmpty() %}
+            
+            {# Render filtre with type == checkbox #}
+            {% if sFilterType == 'checkbox' %}
+                {% for obValue in obPropertyValueList %}
+                    <input type="checkbox" value="{{ obValue.slug }}">
+                    <label>{{ obValue.value }}</label>
+                {% endfor%}
+            {% endif %}
+            
+            {# Render filtre with type == select #}
+            {% if sFilterType == 'select' %}
+                <select>
+                    {% for obValue in obPropertyValueList %}
+                        <option value="{{ obValue.slug }}">{{ obValue.value }}</option>
+                    {% endfor%}
+                </select>
+            {% endif %}
+        {% endfor %}
     {% endif %}
 </div>
 ```
