@@ -45,6 +45,7 @@ If $fStopPrice and $fStartPrice has empty value, then method isn't  apply a filt
   * $arFilterList - array with filter values
   * $obPropertyList - object [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
 
+Method works only with **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin.
 Method applies a filter by offer properties.
 
 You needs to prepare array $arFilterList in format:

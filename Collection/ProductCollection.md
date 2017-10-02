@@ -95,6 +95,7 @@ Method applies a filter and returns product list with offers that have a quantit
   * $arFilterList - array with filter values
   * $obPropertyList - object [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
 
+Method works only with **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin.
 Method applies a filter by product or offer properties.
 
 You needs to prepare array $arFilterList in format:
