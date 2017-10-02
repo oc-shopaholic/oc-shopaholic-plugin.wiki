@@ -37,4 +37,32 @@ If $fStartPrice has empty value, then method applies a filter by range of price 
 If $fStopPrice has empty value, then method applies a filter by range of price value from $fStartPrice.
 If $fStopPrice and $fStartPrice has empty value, then method isn't  apply a filter by range of price value.
 
+```php
+    $obList = OfferCollection::make([1,2,10,15])->filterByPrice(10, 15);
+```
+
 ### filterByProperty($arFilterList, $obPropertyList)
+  * $arFilterList - array with filter values
+  * $obPropertyList - object [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
+
+Method applies a filter by offer properties.
+
+You needs to prepare array $arFilterList in format:
+```php
+    $arFilterList = [
+        '12' => [ //Property ID
+            'green', 'blue'  //Array with values of properties for filtration
+        ],
+        15 => [
+            10, 14          //Array with range of values (only for filter with type 'between')
+        ],
+    ];
+```
+
+You needs to get $obPropertyList object from current category item:
+```php
+    $obCategory = CategoryItem.make(10);
+    $obPropertyList = $obCategory.offer_filter_property;
+    
+    $obList = OfferCollection::make([1,2,10,15])->filterByProperty($arFilterList, $obPropertyList);
+```
