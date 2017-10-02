@@ -116,8 +116,9 @@ You needs to get $obPropertyList object from current category item:
     $obPropertyList = $obCategory.product_filter_property;
     
     $obList = ProductCollection::make([1,2,10,15])->filterByProperty($arFilterList, $obPropertyList);
-```
-```php
+    
+    //.....
+    
     //Apply filter by offer properties
     $obCategory = CategoryItem.make(10);
     $obPropertyList = $obCategory.offer_filter_property;
