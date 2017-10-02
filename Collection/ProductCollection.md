@@ -53,3 +53,74 @@ for product collection. Method returns only active offer.
     $obOfferMinPrice = $obList->getOfferMinPrice();
     $obOfferMaxPrice = $obList->getOfferMaxPrice();
 ```
+
+## Plugin extension "Filter for shopaholic"
+
+**[Filter for Shopaholic](http://octobercms.com/plugin/lovata-filtershopaholic)** plugin adds methods:
+
+### filterByPrice($fStartPrice, $fStopPrice)
+
+Method applies a filter by range of offer price from $fStartPrice to $fStopPrice.
+If $fStartPrice has empty value, then method applies a filter by range of offer price from 0 to $fStopPrice.
+If $fStopPrice has empty value, then method applies a filter by range of offer price from $fStartPrice.
+If $fStopPrice and $fStartPrice has empty value, then method isn't  apply a filter by range of offer price.
+
+```php
+    $obList = ProductCollection::make([1,2,10,15])->filterByPrice(10, 15);
+```
+
+### filterByBrandList($arBrandIDList)
+  * $arBrandIDList - array with brand ID
+
+Method applies a filter by list of brands.
+```php
+    $obList = ProductCollection::make([1,2,10,15])->filterByBrandList([10, 15]);
+```
+
+### filterByDiscount()
+
+Method applies a filter and returns product list with offers that have a discount.
+```php
+    $obList = ProductCollection::make([1,2,10,15])->filterByDiscount();
+```
+
+### filterByQuantity()
+
+Method applies a filter and returns product list with offers that have a quantity value > 0.
+```php
+    $obList = ProductCollection::make([1,2,10,15])->filterByQuantity();
+```
+
+### filterByProperty($arFilterList, $obPropertyList)
+  * $arFilterList - array with filter values
+  * $obPropertyList - object [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
+
+Method applies a filter by product or offer properties.
+
+You needs to prepare array $arFilterList in format:
+```php
+    $arFilterList = [
+        '12' => [ //Property ID
+            'green', 'blue' //Array with values of properties for filtration
+        ],
+        15 => [
+            10, 14 //Array with range of values (only for filter with type 'between')
+        ],
+    ];
+```
+
+You needs to get $obPropertyList object from current category item:
+```php
+    //Apply filter by product properties
+    $obCategory = CategoryItem.make(10);
+    $obPropertyList = $obCategory.product_filter_property;
+    
+    $obList = ProductCollection::make([1,2,10,15])->filterByProperty($arFilterList, $obPropertyList);
+```
+```php
+    //Apply filter by offer properties
+    $obCategory = CategoryItem.make(10);
+    $obPropertyList = $obCategory.offer_filter_property;
+    
+    $obList = ProductCollection::make([1,2,10,15])->filterByProperty($arFilterList, $obPropertyList);
+```

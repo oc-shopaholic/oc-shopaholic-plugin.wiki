@@ -51,10 +51,10 @@ You needs to prepare array $arFilterList in format:
 ```php
     $arFilterList = [
         '12' => [ //Property ID
-            'green', 'blue'  //Array with values of properties for filtration
+            'green', 'blue' //Array with values of properties for filtration
         ],
         15 => [
-            10, 14          //Array with range of values (only for filter with type 'between')
+            10, 14 //Array with range of values (only for filter with type 'between')
         ],
     ];
 ```
