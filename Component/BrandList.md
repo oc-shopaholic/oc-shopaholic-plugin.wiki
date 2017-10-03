@@ -7,7 +7,7 @@ The component allows to work with [BrandCollection](https://github.com/lovata/oc
 ### make($arElementIDList = null)
 **Example: render brand list**
 
-Get brand collection, apply sorting + filter by active flag
+Get collection of brands, apply sorting + filter by flag "active"
 ```twig
 
 {% set obBrandList = BrandList.make().sort().active() %}
@@ -26,7 +26,7 @@ Get brand collection, apply sorting + filter by active flag
 {% endif %}
 ```
 
-Get brand collection, apply sorting + filter by active flag + [Pagination](https://github.com/lovata/oc-toolbox-plugin/wiki/Components#pagination) component
+Get brand collection, apply sorting + filter by flag "active" + [Pagination](https://github.com/lovata/oc-toolbox-plugin/wiki/Components#pagination) component
 ```twig
 
 {# Get brand collection #}

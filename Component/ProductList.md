@@ -8,7 +8,7 @@ You can set default sorting in component settings.
 ### make($arElementIDList = null)
 **Example: render of product list**
 
-Get product collection, apply filter by active flag and category ID.
+Get collection of product, apply filter by flag "active" and category ID.
 ```twig
 
 {% set obCategory = CategoryPage.get() %}
@@ -29,7 +29,7 @@ Get product collection, apply filter by active flag and category ID.
 {% endif %}
 ```
 
-Get product collection, apply filter by active flag and category ID + [Pagination](https://github.com/lovata/oc-toolbox-plugin/wiki/Components#pagination) component.
+Get collection of products, apply filter by flag "active" and category ID + [Pagination](https://github.com/lovata/oc-toolbox-plugin/wiki/Components#pagination) component.
 ```twig
 
 {% set obCategory = CategoryPage.get() %}

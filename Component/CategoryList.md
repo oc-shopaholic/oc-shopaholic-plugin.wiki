@@ -7,7 +7,7 @@ The component allows to work with [CategoryCollection](https://github.com/lovata
 ### make($arElementIDList = null)
 **Example: render of category list**
 
-Get category tree, usage for render category menu.
+Get tree of categories. Example is used in render of category menu.
 ```twig
 
 {% set obCategoryList = CategoryList.make().tree() %}

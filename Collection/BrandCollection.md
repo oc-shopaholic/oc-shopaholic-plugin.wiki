@@ -16,7 +16,7 @@ Method sorts the elements of a collection by the "sort_order" field.
 
 ### active()
 
-Method applies a filter to the field "active" = true  for the elements of a collection
+Method applies a filter to the field "active" = true  for the elements of a collection.
 ```php
     $obList = BrandCollection::make([1,2,10,15])->active();
 ```

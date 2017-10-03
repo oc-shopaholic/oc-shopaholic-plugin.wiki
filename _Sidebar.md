@@ -10,12 +10,18 @@
   * [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage)
   * [ProductList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductList)
   * [Breadcrumbs](https://github.com/lovata/oc-shopaholic-plugin/wiki/Breadcrumbs)
+  * Orders for Shopaholic
+  * [PaymentMethodList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodList)
+  * [ShippingTypeList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeList)
 * Models
   * Shopaholic plugin
   * [Brand](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandModel)
   * [Category](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryModel)
   * [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel)
   * [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel)
+  * Orders for Shopaholic
+  * [PaymentMethod](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodModel)
+  * [ShippingType](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeModel)
   * Properties for Shopaholic plugin
   * [Group](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupModel)
   * [Measure](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureModel)
@@ -27,6 +33,9 @@
   * [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem)
   * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
   * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
+  * Orders for Shopaholic
+  * [PaymentMethodItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodItem)
+  * [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem)
   * Properties for Shopaholic plugin
   * [GroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupItem)
   * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem)
@@ -38,12 +47,15 @@
   * [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection)
   * [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)
   * [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)
+  * Filter for Shopaholic
+  * [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
+  * Orders for Shopaholic
+  * [PaymentMethodCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodCollection)
+  * [ShippingTypeCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeCollection)
   * Properties for Shopaholic plugin
   * [GroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupCollection)
   * [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
   * [PropertyValueCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueCollection)
-  * Filter for Shopaholic
-  * [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
 * Extensions
-  * [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic)
   * [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic)
+  * [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic)

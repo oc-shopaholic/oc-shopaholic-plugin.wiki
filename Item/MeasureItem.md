@@ -1,4 +1,4 @@
-# MeasureItem clas
+# MeasureItem class
 
 MeasureItem class is available in **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin.
 
