@@ -1,0 +1,110 @@
+# MakeOrder component
+
+Cart component is available in **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin.
+
+The component allows to create orders.
+
+**Component properties:**
+  - Mode (Submit form/Ajax form)
+  - Send flash message (only for Ajax mode)
+  - Enable redirect
+  - Choose page for redirect (the URL of the page will be passed to the order ID and order number)
+  
+**Usage:**
+The component is used to process the order form.
+To send an ajax request, you must use the **MakeOrder::onCreate** method.
+You need to send the 'order' object with the order data and the 'user' object with the user data.
+Acceptable order fields: payment_method_id, shipping_type_id, shipping_price, property (array).
+User data will be stored in the 'property' field of the order.
+If the setting is enabled, a new user will be created or the order will be attached to the authorized user.
+
+**Example 1 (Submit form).**
+
+```html
+
+[MakeOrder]
+mode = "submit"
+redirect_on = 1
+redirect_page = "order_success"
+
+[PaymentMethodList]
+
+[ShippingTypeList]
+==
+
+{% set arError = MakeOrder.getErrorMessage %}
+{% set arForm = MakeOrder.getOldFormData %}
+
+<form href="{{ 'order'|page }}">
+    <label for="field-email">Email</label>
+    <input type="email" id="field-email" placeholder="Email" name="user[email]" value="{{ arForm.user.email }}">
+    {% if arError.message is not empty and arError.field == 'email' %}
+        <p>{{ arError.message }}</p>
+    {% endif %}
+    
+    <label for="field-company-name">Company name</label>
+    <input type="text" id="field-company-name" placeholder="My company" name="user[property][company_name]" value="{{ arForm.user.property.company_name }}">
+    
+    {% set obPaymentMethodList = PaymentMethodList.make().sort().active() %}
+    {% if obPaymentMethodList.isNotEmpty() %}
+        <div class="payment-method-list-wrapper">
+            {% for obPaymentMethod in obPaymentMethodList %}
+                <input type="radio" name="order[payment_method_id]" id="payment-{{ obPaymentMethod.id }}" value="{{ obPaymentMethod.id }}">
+                <label for="payment-{{ obPaymentMethod.id }}">{{ obPaymentMethod.name }}</label>
+            {% endfor %}
+        </div>
+    {% endif %}
+    
+    {% set obShippingTypeList = ShippingTypeList.make().sort().active() %}
+    {% if obShippingTypeList.isNotEmpty() %}
+        <div class="payment-method-list-wrapper">
+            {% for obShippingType in obShippingTypeList %}
+                <input type="radio" name="order[shipping_type_id]" id="payment-{{ obShippingType.id }}" value="{{ obShippingType.id }}">
+                <label for="payment-{{ obShippingType.id }}">{{ obShippingType.name }}</label>
+            {% endfor %}
+        </div>
+    {% endif %}
+    
+    <input type="hidden" name="order[shipping_price]" value="5.50">
+    <button type="submit">Submit</button>
+</form>
+{% if arError.message is not empty %}
+    <p>{{ arError.message }}</p>
+{% endif %}
+
+```
+
+**Example 1 (Ajax request).**
+
+```javascript
+
+var data = {
+    'order': {
+        'payment_method_id': 1,
+        'shipping_type_id': 2,
+        'shipping_price': 10.5,
+        'property': {
+            'address': '...',
+            'city': 'Minsk'
+        }
+    },
+    'user': {
+        'email': 'test@test.com',
+        'name': 'Andrey'
+    }
+};
+
+$.request('MakeOrder::onCreate', {
+    'data': data
+});
+
+```
+
+The MakeOrder.getOldFormData method returns the filled form fields, if the form was sent and an error occurred.
+The MakeOrder.getErrorMessage method returns an error message if the form was sent and an error occurred.
+```php
+[
+    'message' => 'Error message',
+    'field'   => 'email',           //Field name, if there was a validation error
+]
+```
