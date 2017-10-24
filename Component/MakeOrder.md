@@ -13,8 +13,8 @@ The component allows to create orders.
 **Usage:**
 The component is used to process the order form.
 To send an ajax request, you must use the **MakeOrder::onCreate** method.
-You need to send the 'order' object with the order data and the 'user' object with the user data.
-Acceptable order fields: payment_method_id, shipping_type_id, shipping_price, property (array).
+You need to send the **'order'** object with the order data and the **'user'** object with the user data.
+Acceptable order fields: **payment_method_id**, **shipping_type_id**, **shipping_price**, **property (array)**.
 User data will be stored in the 'property' field of the order.
 If the setting is enabled, a new user will be created or the order will be attached to the authorized user.
 
