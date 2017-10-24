@@ -11,6 +11,8 @@
   * [ProductList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductList)
   * [Breadcrumbs](https://github.com/lovata/oc-shopaholic-plugin/wiki/Breadcrumbs)
   * Orders for Shopaholic
+  * [Cart](https://github.com/lovata/oc-shopaholic-plugin/wiki/Cart)
+  * [MakeOrder](https://github.com/lovata/oc-shopaholic-plugin/wiki/MakeOrder)
   * [PaymentMethodList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodList)
   * [ShippingTypeList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeList)
 * Models
