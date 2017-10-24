@@ -20,6 +20,7 @@
   * [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel)
   * [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel)
   * Orders for Shopaholic
+  * [CartElement](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementModel)
   * [PaymentMethod](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodModel)
   * [ShippingType](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeModel)
   * Properties for Shopaholic plugin
@@ -34,6 +35,7 @@
   * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
   * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
   * Orders for Shopaholic
+  * [CartElementItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementItem)
   * [PaymentMethodItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodItem)
   * [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem)
   * Properties for Shopaholic plugin
@@ -50,6 +52,7 @@
   * Filter for Shopaholic
   * [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
   * Orders for Shopaholic
+  * [CartElementCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementCollection)
   * [PaymentMethodCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodCollection)
   * [ShippingTypeCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeCollection)
   * Properties for Shopaholic plugin
