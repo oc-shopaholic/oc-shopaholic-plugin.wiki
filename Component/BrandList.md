@@ -37,7 +37,7 @@ Get brand collection, apply sorting + filter by flag "active" + [Pagination](htt
 {% set arPaginationList = Pagination.get(iPage, obBrandList.count()) %}
 
 {# Apply pagination to brand collection and get array with brand items #}
-{% set arBrandList = obBrandList.page(iPage) %}
+{% set arBrandList = obBrandList.page(iPage, Pagination.getCountPerPage()) %}
 
 {% if arBrandList is not empty %}
 

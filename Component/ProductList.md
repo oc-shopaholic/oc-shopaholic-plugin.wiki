@@ -13,7 +13,7 @@ Get collection of product, apply filter by flag "active" and category ID.
 
 {% set obCategory = CategoryPage.get() %}
 
-{% set obProductList = ProductList.make().active().category(obCategory.id) %}
+{% set obProductList = ProductList.make().sort(ProductList.getSorting()).active().category(obCategory.id) %}
 {% if obProductList.isNotEmpty() %}
     <div class="product-list-wrapper">
         {% for obProduct in obProductList %}
@@ -35,14 +35,14 @@ Get collection of products, apply filter by flag "active" and category ID + [Pag
 {% set obCategory = CategoryPage.get() %}
 
 {# Get product collection #}
-{% set obProductList = ProductList.make().active().category(obCategory.id) %}
+{% set obProductList = ProductList.make().sort(ProductList.getSorting()).active().category(obCategory.id) %}
 
 {# Get array with pagination buttons #}
 {% set iPage = Pagination.getPageFromRequest() %}
 {% set arPaginationList = Pagination.get(iPage, obProductList.count()) %}
 
 {# Apply pagination to product collection and get array with product items #}
-{% set arProductList = obProductList.page(iPage) %}
+{% set arProductList = obProductList.page(iPage, Pagination.getCountPerPage()) %}
 
 {% if arProductList is not empty %}
 
