@@ -1,6 +1,6 @@
 # ProductList component
 
-The component allows to work with [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class objects. Component apply sorting of collection with default  value or request value with key **sort**.
+The component allows to work with [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class objects. Component apply sorting of collection with default value or request value with key **sort**.
 You can set default sorting in component settings.
 
 ## Method list
@@ -8,7 +8,7 @@ You can set default sorting in component settings.
 ### make($arElementIDList = null)
 **Example: render of product list**
 
-Get collection of product, apply filter by flag "active" and category ID.
+Get collection of product, apply sorting, filter by flag "active" and category ID.
 ```twig
 
 {% set obCategory = CategoryPage.get() %}
