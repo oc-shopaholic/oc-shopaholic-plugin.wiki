@@ -13,6 +13,7 @@
   * **Orders for Shopaholic**
   * [Cart](https://github.com/lovata/oc-shopaholic-plugin/wiki/Cart)
   * [MakeOrder](https://github.com/lovata/oc-shopaholic-plugin/wiki/MakeOrder)
+  * [OrderPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPage)
   * [PaymentMethodList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodList)
   * [ShippingTypeList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeList)
 * **Models**
