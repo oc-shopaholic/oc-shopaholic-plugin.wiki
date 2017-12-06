@@ -1,1 +1,1 @@
-test
+[Omnipay for Shopaholic](http://octobercms.com/plugin/lovata-omnipayshopaholic) plugin adds fields **'gateway_id', 'gateway_currency', 'gateway_property', 'before_status_id', 'after_status_id'** to [PaymentMethod](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodModel) model.
