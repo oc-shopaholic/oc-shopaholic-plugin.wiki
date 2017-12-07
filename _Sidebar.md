@@ -67,3 +67,4 @@
   * [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic)
   * [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic)
   * [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic)
+  * [Popularity for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PopularityForShopaholic)
