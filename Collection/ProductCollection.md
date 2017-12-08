@@ -126,3 +126,15 @@ You needs to get $obPropertyList object from current category item:
     
     $obList = ProductCollection::make([1,2,10,15])->filterByProperty($arFilterList, $obPropertyList);
 ```
+
+## Plugin extension "Tags for shopaholic"
+
+**[Tags for Shopaholic](http://octobercms.com/plugin/lovata-tagsshopaholic)** plugin adds method:
+
+### tag($iTagID)
+  * $iTagID - tag ID
+
+Method applies a filter by the tag ID.
+```php
+    $obList = ProductCollection::make()->tag(2);
+```

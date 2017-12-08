@@ -16,6 +16,10 @@
   * [OrderPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPage)
   * [PaymentMethodList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodList)
   * [ShippingTypeList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeList)
+  * **Tags for Shopaholic plugin**
+  * [TagData](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagData)
+  * [TagPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagPage)
+  * [TagList](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagList)
 * **Models**
   * **Shopaholic plugin**
   * [Brand](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandModel)
@@ -31,6 +35,8 @@
   * [Measure](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureModel)
   * [Property](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyModel)
   * [PropertyValue](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueModel)
+  * **Tags for Shopaholic plugin**
+  * [Tag](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagModel)
 * **Items**
   * **Shopaholic plugin**
   * [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem)
@@ -46,6 +52,8 @@
   * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem)
   * [PropertyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyItem)
   * [PropertyValueItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueItem)
+  * **Tags for Shopaholic plugin**
+  * [TagItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagItem)
 * **Collections**
   * **Shopaholic plugin**
   * [BrandCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandCollection)
@@ -62,9 +70,12 @@
   * [GroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupCollection)
   * [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
   * [PropertyValueCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueCollection)
+  * **Tags for Shopaholic plugin**
+  * [TagCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagCollection)
 * **Extensions**
   * [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic)
   * [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic)
   * [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic)
   * [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic)
   * [Popularity for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PopularityForShopaholic)
+  * [Tags for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagsForShopaholic)
