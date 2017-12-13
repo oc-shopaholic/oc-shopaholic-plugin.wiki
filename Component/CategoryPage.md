@@ -15,7 +15,7 @@ slug = "{{ :slug }}"
 <div data-id="{{ obCategory.id }}">
     <h1>{{ obCategory.name }}</h1>
     {% if obCategory.preview_image is not empty %}
-        <img src="{{ obCategory.preview_image.path }}" title="{{ obCategory.preview_image.title }}" alt="{{ obCategory.preview_image.alt }}">
+        <img src="{{ obCategory.preview_image.path }}" title="{{ obCategory.preview_image.title }}" alt="{{ obCategory.preview_image.description }}">
     {% endif %}
     <div>{{ obCategory.description|raw }}</div>
     {% if obCategory.children.isNotEmpty() %}

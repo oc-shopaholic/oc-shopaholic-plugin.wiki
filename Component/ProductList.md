@@ -20,7 +20,7 @@ Get collection of product, apply sorting, filter by flag "active" and category I
             <div data-id="{{ obProduct.id }}">
                 <h1>{{ obProduct.name }}</h1>
                 {% if obProduct.preview_image is not empty %}
-                    <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.alt }}">
+                    <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.description }}">
                 {% endif %}
                 <div>{{ obProduct.preview_text }}</div>
             </div>
@@ -52,7 +52,7 @@ Get collection of products, apply filter by flag "active" and category ID + [Pag
             <div data-id="{{ obProduct.id }}">
                 <h1>{{ obProduct.name }}</h1>
                 {% if obProduct.preview_image is not empty %}
-                    <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.alt }}">
+                    <img src="{{ obProduct.preview_image.path }}" title="{{ obProduct.preview_image.title }}" alt="{{ obProduct.preview_image.description }}">
                 {% endif %}
                 <div>{{ obProduct.preview_text }}</div>
             </div>

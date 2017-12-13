@@ -15,7 +15,7 @@ slug = "{{ :slug }}"
 <div data-id="{{ obBrand.id }}">
     <h1>{{ obBrand.name }}</h1>
     {% if obBrand.preview_image is not empty %}
-        <img src="{{ obBrand.preview_image.path }}" title="{{ obBrand.preview_image.title }}" alt="{{ obBrand.preview_image.alt }}">
+        <img src="{{ obBrand.preview_image.path }}" title="{{ obBrand.preview_image.title }}" alt="{{ obBrand.preview_image.description }}">
     {% endif %}
     <div>{{ obBrand.description|raw }}</div>
 </div>
