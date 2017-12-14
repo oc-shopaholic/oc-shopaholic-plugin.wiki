@@ -1,3 +1,5 @@
+* **First steps**
+  * **[Step 1](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-1-It-works)**: It works!
 * **Components**
   * **Shopaholic plugin**
   * [BrandData](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandData)
