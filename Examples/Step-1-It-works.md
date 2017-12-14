@@ -1,3 +1,5 @@
+# Step-1: It works!
+
 Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lovata-shopaholic) plugins and take the first steps:
   1. Install [Toolbox](http://octobercms.com/plugin/lovata-toolbox) plugin.
   2. Install [Shopaholic](http://octobercms.com/plugin/lovata-shopaholic) plugin.
@@ -23,5 +25,6 @@ to get the [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/Ca
       ```
       
 As a result, you should see the category name.
+
 
 We made sure that the plugin works! Let's go to **[Step-2]((https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-2-CreateProductPage))** and create a product page.
