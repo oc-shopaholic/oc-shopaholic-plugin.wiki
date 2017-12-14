@@ -68,7 +68,7 @@ from [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductIt
   
 As a result, you should see the category name.
 
-![](http://images.lovata.com/octobercms/step_2_results.jpg)
+![](http://images.lovata.com/octobercms/step_2_results_2.jpg)
 
 **Full page code**
 ```twig
