@@ -45,4 +45,4 @@ is_hidden = 0
 <h1>{{ obCategory.name }}</h1>
 ```
 
-We made sure that the plugin works! Let's go to **[Step-2]((https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-2-Create-Product-Page))** and create a product page.
+We made sure that the plugin works! Let's go to **[Step-2](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-2-Create-Product-Page)** and create a product page.
