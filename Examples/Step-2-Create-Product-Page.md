@@ -15,7 +15,9 @@ Create product page with URL "/product/:slug". Render product name, description.
   5. Activate your first offer in backend.
   6. Attache images to the your first offer in backend. 
   7. Save your first product in backend.
-  8. Create new page "product".
+  8. Set currency value in Shopaholic settings
+![](http://images.lovata.com/octobercms/step_2_currency_settings.jpg)
+  9. Create new page "product".
       ```twig
       title = "Product"
       url = "/product/:slug"
@@ -26,7 +28,7 @@ Create product page with URL "/product/:slug". Render product name, description.
       slug_required = 1
       ==
       ```
-  9. We use the [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage) component
+  10. We use the [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage) component
      to get the [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class object. Render product name and description.
       ```twig
       {# Get product item #}
@@ -37,7 +39,7 @@ Create product page with URL "/product/:slug". Render product name, description.
           <div>{{ obProduct.description|raw }}</div>
       </div>
       ```
-  10. Get first [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class object
+  11. Get first [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class object
 from [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class object and render offer price and images.
       ```twig
       {# Get product item #}
@@ -62,7 +64,7 @@ from [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductIt
           {% endif %}
       </div>
       ```
-  11. Go to the URL "product/samsung-galaxy-s9"
+  12. Go to the URL "product/samsung-galaxy-s9"
   
 As a result, you should see the category name.
 
