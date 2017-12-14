@@ -4,6 +4,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   1. Install [Toolbox](http://octobercms.com/plugin/lovata-toolbox) plugin.
   2. Install [Shopaholic](http://octobercms.com/plugin/lovata-shopaholic) plugin.
   3. Create first category in backend (for example - "Phones").
+![](http://images.lovata.com/octobercms/step_1_category_form.jpg)
   4. Add a [CategoryData](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryData) component to any page of your project.
       ```twig
       title = "Index"
@@ -26,5 +27,6 @@ to get the [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/Ca
       
 As a result, you should see the category name.
 
+![](http://images.lovata.com/octobercms/step_1_results.jpg)
 
 We made sure that the plugin works! Let's go to **[Step-2]((https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-2-CreateProductPage))** and create a product page.
