@@ -1,6 +1,6 @@
 # Shopaholic plugin
 
-Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lovata-shopaholic) plugins and take the **first steps**:
+Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lovata-shopaholic) plugins and take the **first steps** with **quick start guide**:
   * **[Step 1](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-1-It-works)**: It works!
   * **[Step 2](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-2-Create-Product-Page)**: Create product page.
 
