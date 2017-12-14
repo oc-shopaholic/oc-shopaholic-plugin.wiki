@@ -1,4 +1,4 @@
-* **First steps**
+* **Quick start guide**
   * **[Step 1](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-1-It-works)**: It works!
   * **[Step 2](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-2-Create-Product-Page)**: Create product page.
 * **Components**
