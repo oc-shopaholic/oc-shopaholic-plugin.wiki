@@ -48,7 +48,7 @@ from [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductIt
           <div>{{ obProduct.description|raw }}</div>
       
           {# Get first offer item #}
-          {% set obOffer = obProduct.offer.last() %}
+          {% set obOffer = obProduct.offer.first() %}
           {% if obOffer.isNotEmpty() %}
               {% if obOffer.images.isNotEmpty() %}
                   {% for obImage in obOffer.images %}
