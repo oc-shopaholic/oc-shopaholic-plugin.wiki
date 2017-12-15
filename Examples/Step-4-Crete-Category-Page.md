@@ -12,39 +12,39 @@ Create category tree in backend. Create category page. Render category name, pre
 ![](http://images.lovata.com/octobercms/step_3_category_tree.jpg)
 4. Activate your categories in backend.
 5. Create new page "category".
-    ```twig
-    title = "Category"
-    url = "/category/:slug"
-    is_hidden = 0
-    
-    [CategoryPage]
-    slug = "{{ :slug }}"
-    slug_required = 1
-    ==
-    ```
+```twig
+title = "Category"
+url = "/category/:slug"
+is_hidden = 0
+
+[CategoryPage]
+slug = "{{ :slug }}"
+slug_required = 1
+==
+```
 6. We use the [CategoryPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryPage) component
 to get the [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem) class object. Render category name, preview image, description, list of child categories.
-    ```twig
-    {# Get category item #}
-    {% set obCategory = CategoryPage.get() %}
+```twig
+{# Get category item #}
+{% set obCategory = CategoryPage.get() %}
 
-    <div data-id="{{ obCategory.id }}">
-        <h1>{{ obCategory.name }}</h1>
-        {% if obCategory.preview_image is not empty %}
-            <img src="{{ obCategory.preview_image.getThumb(100, 100) }}" title="{{ obCategory.preview_image.title }}" alt="{{ obCategory.preview_image.description }}">
-        {% endif %}
-        <div>{{ obCategory.description|raw }}</div>
-     
-        {# Let's check that the list of child categories is not empty #}
-        {% if obCategory.children.isNotEmpty() %}
-            <ul>
-                {% for obChildCategory in obCategory.children %}
-                   <li>{{ obChildCategory.name }}</li>
-                {% endfor %}
-            </ul>
-        {% endif%}
-    </div>
-    ```
+<div data-id="{{ obCategory.id }}">
+    <h1>{{ obCategory.name }}</h1>
+    {% if obCategory.preview_image is not empty %}
+        <img src="{{ obCategory.preview_image.getThumb(100, 100) }}" title="{{ obCategory.preview_image.title }}" alt="{{ obCategory.preview_image.description }}">
+    {% endif %}
+    <div>{{ obCategory.description|raw }}</div>
+ 
+    {# Let's check that the list of child categories is not empty #}
+    {% if obCategory.children.isNotEmpty() %}
+        <ul>
+            {% for obChildCategory in obCategory.children %}
+               <li>{{ obChildCategory.name }}</li>
+            {% endfor %}
+        </ul>
+    {% endif%}
+</div>
+```
 7. Go to the URL "/category/mobile"
 
 As a result, you should see:
@@ -64,13 +64,13 @@ Add a check to render categories with active products
 5. Activate your first offer in backend.
 6. Save your first product in backend.
 7. Add a check to render categories with active products
-    ```twig
-    {# Add condition for child category if obChildCategory.product_count > 0 #}
-    {% for obChildCategory in obCategory.children if obChildCategory.product_count > 0 %}
-       ...
-    {% endfor%}
-    ```
-      
+```twig
+{# Add condition for child category if obChildCategory.product_count > 0 #}
+{% for obChildCategory in obCategory.children if obChildCategory.product_count > 0 %}
+   ...
+{% endfor%}
+```
+  
 As a result, you should see the category tree with active products.
 
 ![](http://images.lovata.com/octobercms/step_4_result_2.jpg)
@@ -88,18 +88,18 @@ slug_required = 1
 {% set obCategory = CategoryPage.get() %}
 
 <div data-id="{{ obCategory.id }}">
-    <h1>{{ obCategory.name }}</h1>
-    {% if obCategory.preview_image is not empty %}
-        <img src="{{ obCategory.preview_image.getThumb(100, 100) }}" title="{{ obCategory.preview_image.title }}" alt="{{ obCategory.preview_image.description }}">
-    {% endif %}
-    <div>{{ obCategory.description|raw }}</div>
+<h1>{{ obCategory.name }}</h1>
+{% if obCategory.preview_image is not empty %}
+    <img src="{{ obCategory.preview_image.getThumb(100, 100) }}" title="{{ obCategory.preview_image.title }}" alt="{{ obCategory.preview_image.description }}">
+{% endif %}
+<div>{{ obCategory.description|raw }}</div>
 
-    {% if obCategory.children.isNotEmpty() %}
-        <ul>
-            {% for obChildCategory in obCategory.children if obChildCategory.product_count > 0 %}
-                <li>{{ obChildCategory.name }}</li>
-            {% endfor %}
-        </ul>
-    {% endif%}
+{% if obCategory.children.isNotEmpty() %}
+    <ul>
+        {% for obChildCategory in obCategory.children if obChildCategory.product_count > 0 %}
+            <li>{{ obChildCategory.name }}</li>
+        {% endfor %}
+    </ul>
+{% endif%}
 </div>
 ```
