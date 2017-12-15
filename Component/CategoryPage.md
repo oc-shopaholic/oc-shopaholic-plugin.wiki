@@ -21,8 +21,8 @@ slug = "{{ :slug }}"
     {% if obCategory.children.isNotEmpty() %}
         <ul>
             {% for obChildCategory in obCategory.children %}
-            <li>{{ obChildCategory.name }}</li>
-            {% endif %}
+                <li>{{ obChildCategory.name }}</li>
+            {% endfor %}
         </ul>
     {% endif%}
 </div>

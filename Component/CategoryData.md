@@ -20,7 +20,7 @@ Usage example:
             <ul>
                 {% for obChildCategory in obCategory.children %}
                     <li>{{ obChildCategory.name }}</li>
-                {% endif %}
+                {% endfor %}
             </ul>
         {% endif%}
     </div>
