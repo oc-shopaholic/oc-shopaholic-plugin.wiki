@@ -102,3 +102,5 @@ slug_required = 1
     {% endif %}
 </div>
 ```
+
+Let's go to **[Step-3](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-3-Render-Catalog-Menu)** and render category tree.

@@ -19,7 +19,7 @@ Get tree of categories. Example is used in render of category menu.
                     <ul class="category-child-menu-wrapper">
                         {% for obChildCategory in obCategory.children if obChildCategory.product_count > 0 %}
                             <li>{{ obChildCategory.name }}</li>
-                        {% endif %}
+                        {% endfor %}
                     </ul>
                 {% endif%}
             </li>
