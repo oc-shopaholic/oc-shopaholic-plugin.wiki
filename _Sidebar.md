@@ -1,3 +1,4 @@
+* **[Home](https://github.com/lovata/oc-shopaholic-plugin/wiki/Home)**
 * **[Quick start guide](https://github.com/lovata/oc-shopaholic-plugin/wiki/QuickStartGuide)**
 * **Components**
   * **Shopaholic plugin**
