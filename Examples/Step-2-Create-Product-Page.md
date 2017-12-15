@@ -6,18 +6,19 @@ Create product page with URL "/product/:slug". Render product name, description.
 
 ## Steps
 
-  1. Create your first product in backend (for example "Samsung Galaxy S9").
+  1. Install [Toolbox](http://octobercms.com/plugin/lovata-toolbox) plugin.
+  2. Install [Shopaholic](http://octobercms.com/plugin/lovata-shopaholic) plugin.
+  3. Create your first product in backend (for example "Samsung Galaxy S9").
 ![](http://images.lovata.com/octobercms/step_2_product_form.jpg)
-  2. Activate your first product in backend.
-  3. Attach your product to category (for example "Phones", we created the category "Phones" in [Step-1](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-1-It-works)).
-  4. Create your first offer for the product (for example "Samsung Galaxy S9 Gold, 128Gb").
+  4. Activate your first product in backend.
+  5. Create your first offer for the product (for example "Samsung Galaxy S9 Gold, 128Gb").
 ![](http://images.lovata.com/octobercms/step_2_offer_form.jpg)
-  5. Activate your first offer in backend.
-  6. Attache images to the your first offer in backend. 
-  7. Save your first product in backend.
-  8. Set currency value in Shopaholic settings
+  6. Activate your first offer in backend.
+  7. Attache images to the your first offer in backend. 
+  8. Save your first product in backend.
+  9. Set currency value in Shopaholic settings
 ![](http://images.lovata.com/octobercms/step_2_currency_settings.jpg)
-  9. Create new page "product".
+  10. Create new page "product".
       ```twig
       title = "Product"
       url = "/product/:slug"
@@ -28,7 +29,7 @@ Create product page with URL "/product/:slug". Render product name, description.
       slug_required = 1
       ==
       ```
-  10. We use the [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage) component
+  11. We use the [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage) component
      to get the [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class object. Render product name and description.
       ```twig
       {# Get product item #}
@@ -39,7 +40,7 @@ Create product page with URL "/product/:slug". Render product name, description.
           <div>{{ obProduct.description|raw }}</div>
       </div>
       ```
-  11. Get first [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class object
+  12. Get first [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class object
 from [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class object and render offer price and images.
       ```twig
       {# Get product item #}
@@ -64,9 +65,9 @@ from [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductIt
           {% endif %}
       </div>
       ```
-  12. Go to the URL "product/samsung-galaxy-s9"
+  13. Go to the URL "product/samsung-galaxy-s9"
   
-As a result, you should see the category name.
+As a result, you should see the product data.
 
 ![](http://images.lovata.com/octobercms/step_2_results_2.jpg)
 
