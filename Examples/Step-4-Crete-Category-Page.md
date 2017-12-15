@@ -103,3 +103,5 @@ slug_required = 1
 {% endif %}
 </div>
 ```
+
+Let's go to **[Step 5](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-5-Create-Catalog-Page)** and create catalog page.
