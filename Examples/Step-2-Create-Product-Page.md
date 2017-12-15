@@ -19,52 +19,52 @@ Create product page with URL "/product/:slug". Render product name, description.
 9. Set currency value in Shopaholic settings
 ![](http://images.lovata.com/octobercms/step_2_currency_settings.jpg)
 10. Create new page "product".
-    ```twig
-    title = "Product"
-    url = "/product/:slug"
-    is_hidden = 0
-    
-    [ProductPage]
-    slug = "{{ :slug }}"
-    slug_required = 1
-    ==
-    ```
+```twig
+title = "Product"
+url = "/product/:slug"
+is_hidden = 0
+
+[ProductPage]
+slug = "{{ :slug }}"
+slug_required = 1
+==
+```
 11. We use the [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage) component
 to get the [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class object. Render product name and description.
-    ```twig
-    {# Get product item #}
-    {% set obProduct = ProductPage.get() %}
+```twig
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
 
-    <div data-id="{{ obProduct.id }}">
-        <h1>{{ obProduct.name }}</h1>
-        <div>{{ obProduct.description|raw }}</div>
-    </div>
-    ```
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    <div>{{ obProduct.description|raw }}</div>
+</div>
+```
 12. Get first [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class object
 from [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class object and render offer price and images.
-    ```twig
-    {# Get product item #}
-    {% set obProduct = ProductPage.get() %}
+```twig
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
 
-    <div data-id="{{ obProduct.id }}">
-        <h1>{{ obProduct.name }}</h1>
-        <div>{{ obProduct.description|raw }}</div>
-      
-        {# Get first offer item #}
-        {% set obOffer = obProduct.offer.first() %}
-        {% if obOffer.isNotEmpty() %}
-            {% if obOffer.images.isNotEmpty() %}
-                {% for obImage in obOffer.images %}
-                    <img src="{{ obImage.getThumb(100, 100) }}" title="{{ obImage.title }}" alt="{{ obImage.description }}">
-                {% endfor %}
-                <br>
-            {% endif %}
-            <span>Price: {{ obOffer.price }} {{ obOffer.currency }}</span>
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    <div>{{ obProduct.description|raw }}</div>
+
+    {# Get first offer item #}
+    {% set obOffer = obProduct.offer.first() %}
+    {% if obOffer.isNotEmpty() %}
+        {% if obOffer.images.isNotEmpty() %}
+            {% for obImage in obOffer.images %}
+                <img src="{{ obImage.getThumb(100, 100) }}" title="{{ obImage.title }}" alt="{{ obImage.description }}">
+            {% endfor %}
             <br>
-            <span>Old price: {{ obOffer.old_price }} {{ obOffer.currency }}</span>
         {% endif %}
-    </div>
-    ```
+        <span>Price: {{ obOffer.price }} {{ obOffer.currency }}</span>
+        <br>
+        <span>Old price: {{ obOffer.old_price }} {{ obOffer.currency }}</span>
+    {% endif %}
+</div>
+```
 13. Go to the URL "/product/samsung-galaxy-s9"
   
 As a result, you should see the product data.
