@@ -4,7 +4,7 @@
 
 Create category tree in backend. Create category page. Render category name, preview image, description, list of child categories.
 
-##Steps
+## Steps
 
 1. Install [Toolbox](http://octobercms.com/plugin/lovata-toolbox) plugin.
 2. Install [Shopaholic](http://octobercms.com/plugin/lovata-shopaholic) plugin.
