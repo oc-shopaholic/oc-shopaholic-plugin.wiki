@@ -42,7 +42,7 @@ to get the [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/Ca
                <li>{{ obChildCategory.name }}</li>
             {% endfor %}
         </ul>
-    {% endif%}
+    {% endif %}
 </div>
 ```
 7. Go to the URL "/category/mobile"
@@ -100,6 +100,6 @@ slug_required = 1
             <li>{{ obChildCategory.name }}</li>
         {% endfor %}
     </ul>
-{% endif%}
+{% endif %}
 </div>
 ```

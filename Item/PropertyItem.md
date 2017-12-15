@@ -40,7 +40,7 @@ slug = "{{ :slug }}"
         <ul>
             {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
                 <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
-            {% endif%}
+            {% endfor %}
         </ul>
     {% endif %}
 </div>
@@ -63,7 +63,7 @@ slug = "{{ :slug }}"
         <ul>
             {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
                 <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
-            {% endif%}
+            {% endfor %}
         </ul>
     {% endif %}
 </div>

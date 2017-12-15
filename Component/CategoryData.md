@@ -22,7 +22,7 @@ Usage example:
                     <li>{{ obChildCategory.name }}</li>
                 {% endfor %}
             </ul>
-        {% endif%}
+        {% endif %}
     </div>
 {% endif %}
 ```

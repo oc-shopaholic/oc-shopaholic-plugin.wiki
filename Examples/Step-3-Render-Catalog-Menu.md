@@ -43,7 +43,7 @@ to get the [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/w
                        <li>{{ obChildCategory.name }}</li>
                     {% endfor %}
                     </ul>
-            {% endif%}
+            {% endif %}
             </li>
         {% endfor %}
     </ul>
@@ -103,7 +103,7 @@ is_hidden = 0
                             <li>{{ obChildCategory.name }}</li>
                         {% endfor %}
                     </ul>
-                {% endif%}
+                {% endif %}
             </li>
         {% endfor %}
     </ul>

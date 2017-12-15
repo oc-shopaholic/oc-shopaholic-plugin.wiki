@@ -21,7 +21,7 @@ Get tree of categories. Example is used in render of category menu.
                             <li>{{ obChildCategory.name }}</li>
                         {% endfor %}
                     </ul>
-                {% endif%}
+                {% endif %}
             </li>
         {% endfor %}
     </ul>

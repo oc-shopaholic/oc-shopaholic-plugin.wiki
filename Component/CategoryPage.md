@@ -24,6 +24,6 @@ slug = "{{ :slug }}"
                 <li>{{ obChildCategory.name }}</li>
             {% endfor %}
         </ul>
-    {% endif%}
+    {% endif %}
 </div>
 ```
