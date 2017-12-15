@@ -73,7 +73,7 @@ Add a check to render categories with active products
       
 As a result, you should see the category tree with active products.
 
-![](http://images.lovata.com/octobercms/step_3_result_2.jpg)
+![](http://images.lovata.com/octobercms/step_4_result_2.jpg)
 
 **Full page code**
 ```twig
