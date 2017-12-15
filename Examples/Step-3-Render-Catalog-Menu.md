@@ -109,3 +109,5 @@ is_hidden = 0
     </ul>
 {% endif %}
 ```
+
+Let's go to **[Step-4](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-4-Crete-Category-Page)** and create category page.
