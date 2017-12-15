@@ -51,4 +51,5 @@ to get the [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/w
       ```
       
 As a result, you should see the category tree.
+
 ![](http://images.lovata.com/octobercms/step_3_result_1.jpg)
