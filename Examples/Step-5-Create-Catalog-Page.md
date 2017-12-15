@@ -39,6 +39,7 @@ sorting = "new"
 ```
 We use the [CategoryPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryPage) components to check the slug parameters in the URL display 404 page.
 **:main_category** is slug of category of top level. **:category** is slug of child category.
+
 12. We use the [CategoryPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryPage) component
 to get the [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem) class object. Render category name.
 ```twig
