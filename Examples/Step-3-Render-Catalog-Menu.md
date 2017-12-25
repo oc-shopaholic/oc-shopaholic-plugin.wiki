@@ -1,4 +1,4 @@
-# Step-2: Render the catalog menu using the category tree.
+# Step-3: Render the catalog menu using the category tree.
 
 ## Task - 1
 
