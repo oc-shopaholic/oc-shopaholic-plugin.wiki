@@ -15,7 +15,7 @@ Usage example:
     <div data-id="{{ obTag.id }}">
         <h1>{{ obTag.name }}</h1>
         {% if obTag.preview_image is not empty %}
-            <img src="{{ obTag.preview_image.path }}" title="{{ obTag.preview_image.title }}" alt="{{ obTag.preview_image.alt }}">
+            <img src="{{ obTag.preview_image.path }}" title="{{ obTag.preview_image.title }}" alt="{{ obTag.preview_image.description }}">
         {% endif %}
         <div>{{ obTag.description|raw }}</div>
     </div>

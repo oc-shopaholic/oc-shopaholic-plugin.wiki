@@ -20,7 +20,7 @@ Get collection of tags, apply sorting + filter by flag "active" + filter by cate
             <div data-id="{{ obTag.id }}">
                 <h1>{{ obTag.name }}</h1>
                 {% if obTag.preview_image is not empty %}
-                    <img src="{{ obTag.preview_image.path }}" title="{{ obTag.preview_image.title }}" alt="{{ obTag.preview_image.alt }}">
+                    <img src="{{ obTag.preview_image.path }}" title="{{ obTag.preview_image.title }}" alt="{{ obTag.preview_image.description }}">
                 {% endif %}
                 <div>{{ obTag.preview_text }}</div>
             </div>
