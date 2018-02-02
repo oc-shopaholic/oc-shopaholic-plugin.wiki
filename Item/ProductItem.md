@@ -41,10 +41,44 @@ slug = "{{ :slug }}"
     <h1>{{ obProduct.name }}</h1>
     {# Get list of proeprties for product #}
     {% set obPropertyList = obProduct.property %}
-    {% if obPropertyList.isNotEmpty == true %}
+    {% if obPropertyList.isNotEmpty() == true %}
         <ul>
-            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
-                <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
+            {% for obProperty in obPropertyList if obProperty.hasValue() %}
+                <li>{{ obProperty.name }}: {{ obProperty.property_value.getValueString() }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</div>
+```
+
+## Plugin extension "Reviews for Shopaholic"
+
+
+**[Reviews for Shopaholic](http://octobercms.com/plugin/lovata-reviewsshopaholic)** plugin adds fields:
+  * (float) rating
+  * ([ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)) property
+  
+"property" field in ProductItem object returns [ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)
+object with sorted reviews for this product.
+
+**Example: render product reviews on product page**
+  
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}s
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    <div>{{ obProduct.rating }}</div>
+    {# Get list of reviews #}
+    {% set obReviewList = obProduct.review %}
+    {% if obReviewList.isNotEmpty() == true %}
+        <ul>
+            {% for obReview in obReviewList %}
+            <li>{{ obReview.comment }}</li>
             {% endfor %}
         </ul>
     {% endif %}

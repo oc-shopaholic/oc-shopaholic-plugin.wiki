@@ -45,10 +45,10 @@ slug = "{{ :slug }}"
     {% set obOffer = obProduct.offer.first() %}
     {# Get list of proeprties for offer #}
     {% set obPropertyList = obOffer.property %}
-    {% if obPropertyList.isNotEmpty == true %}
+    {% if obPropertyList.isNotEmpty() == true %}
         <ul>
-            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
-                <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
+            {% for obProperty in obPropertyList if obProperty.hasValue() %}
+                <li>{{ obProperty.name }}: {{ obProperty.property_value.getValueString() }}</li>
             {% endfor %}
         </ul>
     {% endif %}

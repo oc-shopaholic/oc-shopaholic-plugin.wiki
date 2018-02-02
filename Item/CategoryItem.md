@@ -68,10 +68,10 @@ slug = "{{ :slug }}"
     <h1>{{ obCategory.name }}</h1>
     {# Get products proeprty list for category #}
     {% set obPropertyList = obCategory.product_property %}
-    {% if obPropertyList.isNotEmpty == true %}
+    {% if obPropertyList.isNotEmpty() == true %}
         <ul>
-            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
-                <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
+            {% for obProperty in obPropertyList if obProperty.hasValue() %}
+                <li>{{ obProperty.name }}: {{ obProperty.property_value.getValueString() }}</li>
             {% endfor %}
         </ul>
     {% endif %}
@@ -101,17 +101,17 @@ slug = "{{ :slug }}"
     <h1>{{ obCategory.name }}</h1>
     {# Get products proeprty list for category, enabled how filters #}
     {% set obPropertyList = obCategory.product_filter_property %}
-    {% if obPropertyList.isNotEmpty == true %}
-        {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
+    {% if obPropertyList.isNotEmpty() == true %}
+        {% for obProperty in obPropertyList if obProperty.hasValue() %}
             
             {# Render filter name #}
-            <div>{{ obPropertyList.getFilterName(obProeprty.id) }}</div>
+            <div>{{ obPropertyList.getFilterName(obProperty.id) }}</div>
             
             {# Get filter type #}
-            {% set sFilterType = obPropertyList.getFilterType(obProeprty.id) %}
+            {% set sFilterType = obPropertyList.getFilterType(obProperty.id) %}
             
             {# Get proeprty value list #}
-            {% set obPropertyValueList = obProeprty.property_value.sort().unique().notEmpty() %}
+            {% set obPropertyValueList = obProperty.property_value.sort().unique().notEmpty() %}
             
             {# Render filtre with type == checkbox #}
             {% if sFilterType == 'checkbox' %}

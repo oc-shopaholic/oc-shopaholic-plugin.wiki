@@ -25,6 +25,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [OrderPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPage)
     * [PaymentMethodList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodList)
     * [ShippingTypeList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeList)
+  * **Reviews for Shopaholic**
+    * [MakeReview](https://github.com/lovata/oc-shopaholic-plugin/wiki/MakeReview)
   * **Tags for Shopaholic**
     * [TagData](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagData)
     * [TagPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagPage)
@@ -44,6 +46,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [Measure](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureModel)
     * [Property](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyModel)
     * [PropertyValue](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueModel)
+  * **Reviews for Shopaholic**
+    * [Review](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewModel)
   * **Tags for Shopaholic**
     * [Tag](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagModel)
 * **Items**
@@ -61,6 +65,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem)
     * [PropertyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyItem)
     * [PropertyValueItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueItem)
+  * **Reviews for Shopaholic**
+    * [ReviewItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewItem)
   * **Tags for Shopaholic**
     * [TagItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagItem)
 * **Collections**
@@ -79,6 +85,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [GroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupCollection)
     * [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
     * [PropertyValueCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueCollection)
+  * **Reviews for Shopaholic**
+    * [ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)
   * **Tags for Shopaholic**
     * [TagCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagCollection)
 * **Extensions**
@@ -87,4 +95,5 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic)
   * [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic)
   * [Popularity for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PopularityForShopaholic)
+  * [Reviews for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewsForShopaholic)
   * [Tags for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagsForShopaholic)

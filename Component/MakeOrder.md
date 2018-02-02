@@ -1,6 +1,6 @@
 # MakeOrder component
 
-Cart component is available in **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin.
+MakeOrder component is available in **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin.
 
 The component allows to create orders.
 

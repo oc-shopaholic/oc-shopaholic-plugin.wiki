@@ -36,10 +36,10 @@ slug = "{{ :slug }}"
     <h1>{{ obCategory.name }}</h1>
     {# Get products proeprty list for category #}
     {% set obPropertyList = obCategory.product_property %}
-    {% if obPropertyList.isNotEmpty == true %}
+    {% if obPropertyList.isNotEmpty() == true %}
         <ul>
-            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
-                <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
+            {% for obProperty in obPropertyList if obProperty.hasValue() %}
+                <li>{{ obProperty.name }}: {{ obProperty.property_value.getValueString() }}</li>
             {% endfor %}
         </ul>
     {% endif %}
@@ -59,10 +59,10 @@ slug = "{{ :slug }}"
     <h1>{{ obProduct.name }}</h1>
     {# Get list of proeprties for product #}
     {% set obPropertyList = obProduct.property %}
-    {% if obPropertyList.isNotEmpty == true %}
+    {% if obPropertyList.isNotEmpty() == true %}
         <ul>
-            {% for obProeprty in obPropertyList if obProeprty.hasValue() %}
-                <li>{{ obProeprty.name }}: {{ obProeprty.property_value.getValueString() }}</li>
+            {% for obProperty in obPropertyList if obProperty.hasValue() %}
+                <li>{{ obProperty.name }}: {{ obProperty.property_value.getValueString() }}</li>
             {% endfor %}
         </ul>
     {% endif %}
