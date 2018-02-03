@@ -56,9 +56,9 @@ slug = "{{ :slug }}"
 
 **[Reviews for Shopaholic](http://octobercms.com/plugin/lovata-reviewsshopaholic)** plugin adds fields:
   * (float) rating
-  * ([ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)) property
+  * ([ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)) review
   
-"property" field in ProductItem object returns [ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)
+"review" field in ProductItem object returns [ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)
 object with sorted reviews for this product.
 
 **Example: render product reviews on product page**

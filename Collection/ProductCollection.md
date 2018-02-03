@@ -16,6 +16,8 @@ Available sorting value:
   * 'price|desc'
   * 'new'
   * 'popularity|desc' (Available with "[Popularity for Shopaholic](http://octobercms.com/plugin/lovata-popularityshopaholic)" plugin).
+  * 'rating|desc' (Available with "[Reviews for Shopaholic](http://octobercms.com/plugin/lovata-reviewsshopaholic)" plugin).
+  * 'rating|asc' (Available with "[Reviews for Shopaholic](http://octobercms.com/plugin/lovata-reviewsshopaholic)" plugin).
 ```php
     $obList = ProductCollection::make([1,2,10,15])->sort('price|desc');
 ```
