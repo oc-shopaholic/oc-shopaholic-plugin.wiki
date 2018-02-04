@@ -109,8 +109,8 @@ slug = "{{ :slug }}"
     {% set obProductList = obProduct.related.active() %}
     {% if obProductList.isNotEmpty() == true %}
         <ul>
-            {% for obProduct in obProductList %}
-                <li>{{ obProduct.name }}</li>
+            {% for obRelatedProduct in obProductList %}
+                <li>{{ obRelatedProduct.name }}</li>
             {% endfor %}
         </ul>
     {% endif %}
@@ -141,8 +141,8 @@ slug = "{{ :slug }}"
     {% set obProductList = obProduct.accessory.active() %}
     {% if obProductList.isNotEmpty() == true %}
         <ul>
-            {% for obProduct in obProductList %}
-                <li>{{ obProduct.name }}</li>
+            {% for obAccessoryProduct in obProductList %}
+                <li>{{ obAccessoryProduct.name }}</li>
             {% endfor %}
         </ul>
     {% endif %}
