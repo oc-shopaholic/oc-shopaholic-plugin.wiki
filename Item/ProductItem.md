@@ -53,7 +53,6 @@ slug = "{{ :slug }}"
 
 ## Plugin extension "Reviews for Shopaholic"
 
-
 **[Reviews for Shopaholic](http://octobercms.com/plugin/lovata-reviewsshopaholic)** plugin adds fields:
   * (float) rating
   * ([ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)) review
@@ -73,12 +72,77 @@ slug = "{{ :slug }}"
 <div data-id="{{ obProduct.id }}">
     <h1>{{ obProduct.name }}</h1>
     <div>{{ obProduct.rating }}</div>
+    
     {# Get list of reviews #}
     {% set obReviewList = obProduct.review %}
     {% if obReviewList.isNotEmpty() == true %}
         <ul>
             {% for obReview in obReviewList %}
-            <li>{{ obReview.comment }}</li>
+                <li>{{ obReview.comment }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</div>
+```
+
+## Plugin extension "Related products for Shopaholic"
+
+**[Related products for Shopaholic](http://octobercms.com/plugin/lovata-relatedproductsshopaholic)** plugin adds fields:
+  * ([ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)) related
+  
+"related" field in ProductItem object returns [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)
+object with related products.
+
+**Example: render product list of related products on product page**
+
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}s
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    
+    {# Get list of related products #}
+    {% set obProductList = obProduct.related.active() %}
+    {% if obProductList.isNotEmpty() == true %}
+        <ul>
+            {% for obProduct in obProductList %}
+                <li>{{ obProduct.name }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</div>
+```
+
+## Plugin extension "Accessories for Shopaholic"
+
+**[Accessories for Shopaholic](http://octobercms.com/plugin/lovata-accessoriesshopaholic)** plugin adds fields:
+  * ([ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)) accessory
+  
+"accessory" field in ProductItem object returns [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)
+object with accessories of the product.
+
+**Example: render product list of accessories on product page**
+
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}s
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    
+    {# Get list of accessory #}
+    {% set obProductList = obProduct.accessory.active() %}
+    {% if obProductList.isNotEmpty() == true %}
+        <ul>
+            {% for obProduct in obProductList %}
+                <li>{{ obProduct.name }}</li>
             {% endfor %}
         </ul>
     {% endif %}
