@@ -55,6 +55,7 @@ slug = "{{ :slug }}"
 
 **[Reviews for Shopaholic](http://octobercms.com/plugin/lovata-reviewsshopaholic)** plugin adds fields:
   * (float) rating
+  * (array) rating_data For example: [1 => 0, 2 => 4, 3 => 7, 4 => 21, 5 => 48]
   * ([ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)) review
   
 "review" field in ProductItem object returns [ReviewCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewCollection)
@@ -84,6 +85,12 @@ slug = "{{ :slug }}"
     {% endif %}
 </div>
 ```
+
+**[Reviews for Shopaholic](http://octobercms.com/plugin/lovata-reviewsshopaholic)** plugin adds methods (For example rating_data = [1 => 0, 2 => 0, 3 => 0, 4 => 3, 5 => 1]):
+
+  * getRatingCount($iRating) - Method returns the number of reviews with a rating value = $iRating. For example: $obProduct->getRatingCount(4) returns 3.
+  * getRatingPercent($iRating) - Method returns the number of reviews with a rating value = $iRating in percentage. For example: $obProduct->getRatingPercent(4) returns 75.
+  * getRatingTotalCount() - Method returns total count of reviews with a rating. For example: $obProduct->getRatingTotalCount() returns 4.
 
 ## Plugin extension "Related products for Shopaholic"
 
