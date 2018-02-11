@@ -11,3 +11,6 @@ The ShippingTypeItem class is extended from [ElementItem](https://github.com/lov
   * (string) **name**
   * (string) **code**
   * (string) **preview_text**
+  * (string) **price** - formatted price string (**"5,95"**)
+  * (float) **price_value** - float price value (**5.95**)
+  * (string) **currency** - currency value from settings
