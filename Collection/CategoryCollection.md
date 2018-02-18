@@ -16,7 +16,7 @@ Method returns category list of top level. Method returns only active categories
 
 ## Plugin extension "Search for shopaholic", "Sphinx for shopaholic"
 
-**[Search for Shopaholic](http://octobercms.com/plugin/lovata-searchshopaholic)**, [Sphinx for shopaholic](http://octobercms.com/plugin/lovata-sphinxshopaholic) plugins adds method:
+**[Search for Shopaholic](http://octobercms.com/plugin/lovata-searchshopaholic)**, **[Sphinx for shopaholic](http://octobercms.com/plugin/lovata-sphinxshopaholic)** plugins adds method:
 
 ### search($sSearchString)
   * $sSearchString - search string
