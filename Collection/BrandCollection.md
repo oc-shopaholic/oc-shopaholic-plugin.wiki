@@ -30,3 +30,15 @@ Method applies a filter by the category ID.
 ```php
     $obList = BrandCollection::make()->category(2);
 ```
+
+## Plugin extension "Search for shopaholic", "Sphinx for shopaholic"
+
+**[Search for Shopaholic](http://octobercms.com/plugin/lovata-searchshopaholic)**, [Sphinx for shopaholic](http://octobercms.com/plugin/lovata-sphinxshopaholic) plugins adds method:
+
+### search($sSearchString)
+  * $sSearchString - search string
+
+Method search elements by name, preview_text, description, search_synonym, search_content fields.
+```php
+    $obList = ProductCollection::make()->search('test search');
+```

@@ -129,6 +129,18 @@ You needs to get $obPropertyList object from current category item:
     $obList = ProductCollection::make([1,2,10,15])->filterByProperty($arFilterList, $obPropertyList);
 ```
 
+## Plugin extension "Search for shopaholic", "Sphinx for shopaholic"
+
+**[Search for Shopaholic](http://octobercms.com/plugin/lovata-searchshopaholic)**, [Sphinx for shopaholic](http://octobercms.com/plugin/lovata-sphinxshopaholic) plugins adds method:
+
+### search($sSearchString)
+  * $sSearchString - search string
+
+Method search elements by name, code, preview_text, description, search_synonym, search_content fields.
+```php
+    $obList = ProductCollection::make()->search('test search');
+```
+
 ## Plugin extension "Tags for shopaholic"
 
 **[Tags for Shopaholic](http://octobercms.com/plugin/lovata-tagsshopaholic)** plugin adds method:

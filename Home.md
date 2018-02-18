@@ -98,4 +98,6 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * [Popularity for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PopularityForShopaholic)
   * [Related products for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/RelatedProductsForShopaholic)
   * [Reviews for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewsForShopaholic)
+  * [Search for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/SearchForShopaholic)
+  * [Sphinx for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/SphinxForShopaholic)
   * [Tags for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagsForShopaholic)
