@@ -97,7 +97,7 @@ Method returns [CartElementCollection](https://github.com/lovata/oc-shopaholic-p
     {% for obCartElement in obCartElementList %}
         {% set obOffer = obCartElement.offer %}
         <div>Name: {{ obOffer.product.name }}</div>
-        <div>Quantity: <input type="number">{{ obCartElement.quantity }}</input></div>
+        <div>Quantity: <input type="number" value="{{ obCartElement.quantity }}"></div>
         <div>Price: {{ obOffer.price }} {{ obOffer.currency }}</div>
         <div>Total price: {{ obCartElement.price }} {{ obCartElement.currency }}</div>
     {% endfor %}
