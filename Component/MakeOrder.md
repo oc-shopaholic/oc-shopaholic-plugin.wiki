@@ -108,3 +108,46 @@ The MakeOrder.getErrorMessage method returns an error message if the form was se
     'field'   => 'email',           //Field name, if there was a validation error
 ]
 ```
+
+### Event "shopaholic.order.created"
+You can add your logic after creating an order.
+```php
+
+Event::listen('shopaholic.order.created', function($obOrder) {
+    ...
+});
+```
+
+### Event "shopaholic.order.created.user.template.data"
+You can add additional fields in the email template **(for users)**.
+By default, the 'lovata.ordersshopaholic::mail.create_order_user' template is used.
+To integrate with the Translate plugin, you need to create templates for languages with suffix = language code.
+For example:
+  * 'lovata.ordersshopaholic::mail.create_order_user' - for default language
+  * 'lovata.ordersshopaholic::mail.create_order_user_ru' - for language with code 'ru'
+```php
+
+Event::listen('shopaholic.order.created.user.template.data', function($obOrder) {
+    ...
+    
+    //Return array with addition fields
+    return $arResult;
+});
+```
+
+### Event "shopaholic.order.created.manager.template.data"
+You can add additional fields in the email template **(for managers)**.
+By default, the 'lovata.ordersshopaholic::mail.create_order_manager' template is used.
+To integrate with the Translate plugin, you need to create templates for languages with suffix = language code.
+For example:
+  * 'lovata.ordersshopaholic::mail.create_order_manager' - for default language
+  * 'lovata.ordersshopaholic::mail.create_order_manager_ru' - for language with code 'ru'
+```php
+
+Event::listen('shopaholic.order.created.manager.template.data', function($obOrder) {
+    ...
+    
+    //Return array with addition fields
+    return $arResult;
+});
+```
