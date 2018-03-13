@@ -152,3 +152,14 @@ Method applies a filter by the tag ID.
 ```php
     $obList = ProductCollection::make()->tag(2);
 ```
+
+## Plugin extension "Compare for shopaholic"
+
+**[Compare for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CompareForShopaholic)** plugin adds method:
+
+### compare()
+
+Method returns the list of products added to the compare.
+```php
+    $obList = ProductCollection::make()->compare()->active();
+```

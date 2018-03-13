@@ -91,6 +91,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [TagCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagCollection)
 * **Extensions**
   * [Accessories for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/AccessoriesForShopaholic)
+  * [Compare for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CompareForShopaholic)
   * [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic)
   * [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic)
   * [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic)

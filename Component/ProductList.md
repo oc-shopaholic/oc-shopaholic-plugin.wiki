@@ -76,3 +76,35 @@ Get active sorting key value.
 
 ### onAjaxRequest()
 Empty method for ajax request.
+
+## Plugin extension "Compare for shopaholic"
+
+**[Compare for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CompareForShopaholic)** plugin adds methods:
+
+### onAddToCompare()
+
+Methods adds product to compare
+
+```javascript
+$.request('ProductData::onAddToCompare', {
+    data: {'product_id': 10}
+});
+```
+
+### onRemoveFromCompare()
+
+Methods removes product from compare
+
+```javascript
+$.request('ProductData::onRemoveFromCompare', {
+    data: {'product_id': 10}
+});
+```
+
+### onClearCompareList()
+
+Methods clears the list of products added to the compare
+
+```javascript
+$.request('ProductData::onClearCompareList');
+```

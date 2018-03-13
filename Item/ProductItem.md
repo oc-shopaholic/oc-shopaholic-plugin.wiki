@@ -155,3 +155,22 @@ slug = "{{ :slug }}"
     {% endif %}
 </div>
 ```
+
+## Plugin extension "Compare for shopaholic"
+
+**[Compare for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CompareForShopaholic)** plugin adds method:
+
+### inCompare()
+
+Method returns true if the product is added in compare.
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
+{% if obProduct.inCompare() %}
+    <div>in compare</div>
+{% endif %}
+```
