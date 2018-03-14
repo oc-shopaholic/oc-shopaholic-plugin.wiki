@@ -37,7 +37,7 @@ slug = "{{ :slug }}"
 Methods adds product to compare
 
 ```javascript
-$.request('ProductData::onAddToCompare', {
+$.request('ProductPage::onAddToCompare', {
     data: {'product_id': 10}
 });
 ```
@@ -47,7 +47,7 @@ $.request('ProductData::onAddToCompare', {
 Methods removes product from compare
 
 ```javascript
-$.request('ProductData::onRemoveFromCompare', {
+$.request('ProductPage::onRemoveFromCompare', {
     data: {'product_id': 10}
 });
 ```
@@ -57,5 +57,5 @@ $.request('ProductData::onRemoveFromCompare', {
 Methods clears the list of products added to the compare
 
 ```javascript
-$.request('ProductData::onClearCompareList');
+$.request('ProductPage::onClearCompareList');
 ```

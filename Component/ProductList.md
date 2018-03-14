@@ -86,7 +86,7 @@ Empty method for ajax request.
 Methods adds product to compare
 
 ```javascript
-$.request('ProductData::onAddToCompare', {
+$.request('ProductList::onAddToCompare', {
     data: {'product_id': 10}
 });
 ```
@@ -96,7 +96,7 @@ $.request('ProductData::onAddToCompare', {
 Methods removes product from compare
 
 ```javascript
-$.request('ProductData::onRemoveFromCompare', {
+$.request('ProductList::onRemoveFromCompare', {
     data: {'product_id': 10}
 });
 ```
@@ -106,5 +106,5 @@ $.request('ProductData::onRemoveFromCompare', {
 Methods clears the list of products added to the compare
 
 ```javascript
-$.request('ProductData::onClearCompareList');
+$.request('ProductList::onClearCompareList');
 ```
