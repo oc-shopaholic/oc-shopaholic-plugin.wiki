@@ -58,3 +58,26 @@ Methods clears the list of products added to the compare
 ```javascript
 $.request('ProductData::onClearCompareList');
 ```
+
+## Plugin extension "Viewed products for shopaholic"
+
+**[Viewed products for Shopaholic](http://octobercms.com/plugin/lovata-viewedproductsshopaholic)** plugin adds method:
+
+
+### onRemoveFromViewedProductList()
+
+Methods removes product from viewed products list
+
+```javascript
+$.request('ProductData::onRemoveFromViewedProductList', {
+    data: {'product_id': 10}
+});
+```
+
+### onClearViewedProductList()
+
+Methods clears the list of viewed products
+
+```javascript
+$.request('ProductData::onClearViewedProductList');
+```

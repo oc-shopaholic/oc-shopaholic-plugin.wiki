@@ -102,3 +102,4 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * [Search for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/SearchForShopaholic)
   * [Sphinx for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/SphinxForShopaholic)
   * [Tags for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagsForShopaholic)
+  * [Viewed products for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/ViewedProductsForShopaholic)
