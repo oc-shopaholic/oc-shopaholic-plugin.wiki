@@ -11,3 +11,8 @@ Release version **1.1.0**
 
 Release version **1.1.0**
   * Add FilterByDiscountStore, FilterByPropertyStore, FilterByQuantityStore classes. **Requires Toolbox plugin version 1.10.0 and later.
+  
+### [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic) plugin.
+
+Release version **1.1.0**
+  * Update logic for price field of Order model. **Requires Toolbox plugin version 1.10.0 and later.
