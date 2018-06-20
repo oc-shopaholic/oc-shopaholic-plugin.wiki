@@ -4,5 +4,10 @@
 
 ### [Accessories for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/AccessoriesForShopaholic) plugin.
 
-Release version **1.10.0**
-  * Add AccessoryListStore class. Refactoring ProductModelHandler class. **Requires Toolbox plugin version 1.10.0 and later**.
+Release version **1.1.0**
+  * Add AccessoryListStore class. Refactoring ProductModelHandler class. **Requires Toolbox plugin version 1.10.0 and later.
+  
+### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
+
+Release version **1.1.0**
+  * Add FilterByDiscountStore, FilterByPropertyStore, FilterByQuantityStore classes. **Requires Toolbox plugin version 1.10.0 and later.
