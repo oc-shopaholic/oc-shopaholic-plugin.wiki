@@ -8,7 +8,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
 * **[Step 5](https://github.com/lovata/oc-shopaholic-plugin/wiki/Step-5-Create-Catalog-Page)**: Create catalog page with render list of products.
 
 * **Support**
-  * [Changelog]((https://github.com/lovata/oc-shopaholic-plugin/wiki/ChangeLog))
+  * [Changelog](https://github.com/lovata/oc-shopaholic-plugin/wiki/ChangeLog)
 * **Components**
   * **Shopaholic plugin**
     * [BrandData](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandData)

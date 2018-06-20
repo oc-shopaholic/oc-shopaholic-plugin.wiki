@@ -1,7 +1,7 @@
 * **[Home](https://github.com/lovata/oc-shopaholic-plugin/wiki/Home)**
 * **[Quick start guide](https://github.com/lovata/oc-shopaholic-plugin/wiki/QuickStartGuide)**
 * **Support**
-  * [Changelog]((https://github.com/lovata/oc-shopaholic-plugin/wiki/ChangeLog))
+  * [Changelog](https://github.com/lovata/oc-shopaholic-plugin/wiki/ChangeLog)
 * **Components**
   * **Shopaholic plugin**
   * [BrandData](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandData)
