@@ -27,6 +27,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [OrderPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPage)
     * [PaymentMethodList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodList)
     * [ShippingTypeList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeList)
+    * [StatusList](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusTypeList)
   * **Reviews for Shopaholic**
     * [MakeReview](https://github.com/lovata/oc-shopaholic-plugin/wiki/MakeReview)
   * **Tags for Shopaholic**
@@ -40,7 +41,9 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel)
     * [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel)
   * **Orders for Shopaholic**
-    * [CartElement](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementModel)
+    * [CartPosition](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionModel)
+    * [Order](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderModel)
+    * [OrderPosition](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionModel)
     * [PaymentMethod](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodModel)
     * [ShippingType](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeModel)
   * **Properties for Shopaholic**
@@ -59,9 +62,12 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
     * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
   * **Orders for Shopaholic**
-    * [CartElementItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementItem)
+    * [CartPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem)
+    * [OrderItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderItem)
+    * [OrderPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionItem)
     * [PaymentMethodItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodItem)
     * [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem)
+    * [StatusItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusItem)
   * **Properties for Shopaholic**
     * [GroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupItem)
     * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem)
@@ -80,9 +86,12 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * **Filter for Shopaholic**
     * [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
   * **Orders for Shopaholic**
-    * [CartElementCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementCollection)
+    * [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection)
+    * [OrderCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderCollection)
+    * [OrderPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionCollection)
     * [PaymentMethodCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodCollection)
     * [ShippingTypeCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeCollection)
+    * [StatusCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusCollection)
   * **Properties for Shopaholic**
     * [GroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupCollection)
     * [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
@@ -105,3 +114,4 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * [Sphinx for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/SphinxForShopaholic)
   * [Tags for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagsForShopaholic)
   * [Viewed products for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/ViewedProductsForShopaholic)
+  * [Integration with User plugins](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithUserPlugin)

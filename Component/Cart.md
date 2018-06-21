@@ -2,7 +2,7 @@
 
 Cart component is available in **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin.
 
-The component allows to work with [CartElementCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementCollection) class objects.
+The component allows to work with [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection) class objects.
 
 ## Method list
 
@@ -16,9 +16,9 @@ Method adds offers to cart.
 //Prepare object with offers
 var data = {
     'cart': [
-        {'offer_id': 2, 'quantity': 4},
-        {'offer_id': 5, 'quantity': 1},
-        {'offer_id': 10, 'quantity': 1}
+        {'offer_id': 2, 'quantity': 4, 'property': {'double_cheese': true}},
+        {'offer_id': 5, 'quantity': 1, 'property': {'double_cheese': false}},
+        {'offer_id': 10, 'quantity': 1, 'property': {'double_cheese': true}}
     ]
 };
 
@@ -87,22 +87,22 @@ $.request('Cart::onClear', {
 
 ### get()
 
-Method returns [CartElementCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartElementCollection) class object.
+Method returns [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection) class object.
 **Example:**
 
 ```twig
 
-{% set obCartElementList = Cart.get() %}
-{% if obCartElementList.isNotEmpty() %}
-    {% for obCartElement in obCartElementList %}
-        {% set obOffer = obCartElement.offer %}
+{% set obCartPositionList = Cart.get() %}
+{% if obCartPositionList.isNotEmpty() %}
+    {% for obCartPosition in obCartPositionList %}
+        {% set obOffer = obCartPosition.offer %}
         <div>Name: {{ obOffer.product.name }}</div>
-        <div>Quantity: <input type="number" value="{{ obCartElement.quantity }}"></div>
+        <div>Quantity: <input type="number" value="{{ obCartPosition.quantity }}"></div>
         <div>Price: {{ obOffer.price }} {{ obOffer.currency }}</div>
-        <div>Total price: {{ obCartElement.price }} {{ obCartElement.currency }}</div>
+        <div>Total price: {{ obCartPosition.price }} {{ obCartPosition.currency }}</div>
     {% endfor %}
     
-    <div>Total price: {{ obCartElementList.getTotalPrice() }} {{ obCartElementList.getCurrency() }}</div>
+    <div>Total price: {{ obCartPositionList.getTotalPrice() }} {{ obCartPositionList.getCurrency() }}</div>
 {% else %}
  <div>Cart is empty</div>
 {% endif %}

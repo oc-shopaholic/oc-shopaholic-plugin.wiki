@@ -14,6 +14,13 @@ Method returns category list of top level. Method returns only active categories
     $obList = CategoryCollection::make()->tree();
 ```
 
+### active()
+
+Method applies a filter to the field "active" = true  for the elements of a collection.
+```php
+    $obList = CategoryCollection::make([1,2,10,15])->active();
+```
+
 ## Plugin extension "Search for shopaholic", "Sphinx for shopaholic"
 
 **[Search for Shopaholic](http://octobercms.com/plugin/lovata-searchshopaholic)**, **[Sphinx for shopaholic](http://octobercms.com/plugin/lovata-sphinxshopaholic)** plugins adds method:

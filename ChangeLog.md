@@ -1,18 +1,69 @@
 # Changelog
 
-## Updates for June 20, 2018
+## Updates for June 21, 2018
 
 ### [Accessories for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/AccessoriesForShopaholic) plugin.
 
 Release version **1.1.0**
-  * Add AccessoryListStore class. Refactoring ProductModelHandler class. **Requires Toolbox plugin version 1.10.0 and later.
+  * Add AccessoryListStore class. Refactoring ProductModelHandler class. **Requires Toolbox plugin version 1.10.0 and later**.
   
 ### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
 
 Release version **1.1.0**
-  * Add FilterByDiscountStore, FilterByPropertyStore, FilterByQuantityStore classes. **Requires Toolbox plugin version 1.10.0 and later.
+  * Add FilterByDiscountStore, FilterByPropertyStore, FilterByQuantityStore classes. **Requires Toolbox plugin version 1.10.0 and later**.
   
 ### [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic) plugin.
 
 Release version **1.1.0**
-  * Update logic for price field of Order model. **Requires Toolbox plugin version 1.10.0 and later.
+  * Update logic for price field of Order model. **Requires Toolbox plugin version 1.10.0 and later**.
+  
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version **1.6.0**
+  * Add classes: [OrderCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderCollection),
+[OrderPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionCollection),
+[StatusCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusCollection),
+[OrderItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderItem),
+[OrderPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionItem),
+[StatusItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusItem).
+  * Add [StatusList](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusTypeList) component.
+  * Adding the ability to **create cart positions with custom properties** (Fox example: {'double_cheese': true}).
+  * Adding the ability to **create custom properties for order positions** (Fox example: comment).
+  * Adding the ability to **attach users with orders**.
+  * Adding the ability to **create/update order positions in backend**.
+  * Add filter order list (backend) by payment method, shipping type, created_at/update_at fields.
+  * Add "hasMany" relation in User model with Order model.
+  * Add "user_list" property in User model. Add "order" in UserItem class.
+  * Refactoring CartProcessor, OrderProcessor classes.
+  * Rename classes: CartElementCollection => [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection), CartElementItem => [CartPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem).
+  * **Requires Toolbox plugin version 1.10.0 and later.**
+  
+### [Popularity for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PopularityForShopaholic) plugin.
+
+Release version **1.1.0**
+  * Refactoring *Event classes. **Requires Toolbox plugin version 1.10.0 and later and "Order for Shopaholic" plugin version 1.6.0 and later**.
+  
+### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.
+
+Release version **1.2.0**
+  * Refactoring *Event, *Model, *Item, *Collection classes. **Requires Toolbox plugin version 1.10.0 and later**.
+  
+### [Related products for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/RelatedProductsForShopaholic) plugin.
+
+Release version **1.1.0**
+  * Add RelatedProductListStore class. Refactoring ProductModelHandler class. **Requires Toolbox plugin version 1.10.0 and later**.
+  
+### [Reviews for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/ReviewsForShopaholic) plugin.
+
+Release version **1.3.0**
+  * Add new store classes. Refactoring *Store, *Item, *Collection classes. **Requires Toolbox plugin version 1.10.0 and later**.
+  
+### **Shopaholic** plugin.
+
+Release version **1.9.0**
+  * Add PriceHelperTrait, TraitCached in models.
+  * Add active() method to [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection) class.
+  * Move PriceHelper class from Shopaholic plugin to Toolbox plugin.
+  * Add new store classes.
+  * Refactoring *Store, *Item, *Collection classes.
+  * **Requires Toolbox plugin version 1.10.0 and later**.
