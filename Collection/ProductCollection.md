@@ -29,12 +29,22 @@ Method applies a filter to the field "active" = true  for the elements of a coll
     $obList = ProductCollection::make([1,2,10,15])->active();
 ```
 
-### category($iCategoryID)
-  * $iCategoryID - product category ID
+### category($iCategoryID, $bWithChildren = false)
+  * $iCategoryID - product category ID or array with ID of categories
+  * $bWithChildren - flag, if == true, then method returns list of products for category with ID == $iCategoryID + products of children categories 
 
 Method applies a filter by the category ID.
 ```php
     $obList = ProductCollection::make()->category(2);
+```
+```php
+    $obList = ProductCollection::make()->category(2, true);
+```
+```php
+    $obList = ProductCollection::make()->category([2, 5, 6]);
+```
+```php
+    $obList = ProductCollection::make()->category([2, 5, 6], true);
 ```
 
 ### brand($iBrandID)

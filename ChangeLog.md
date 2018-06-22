@@ -1,5 +1,23 @@
 # Changelog
 
+## Updates for June 22, 2018
+  
+### **Shopaholic** plugin.
+
+Release version **1.10.0**
+  * Adding additional "BelongsToMany" relation between Category and Product models.
+Now you can use "BelongsTo" relation between Category and Product models, how main category of product.
+And you can use additional "BelongsToMany" relation between Category and Product models that get you ability to render products in different categories.
+  * Improved category() method of [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class.
+  * You can get products of child categories, for this you need to pass in category() method ID of parent category + flag = true. For example:
+  ```php
+  $obList = ProductCollection::make()->category(2, true);
+  ```
+  * You can get products for list of categories, for this you need to pass in category() method array with ID of categories. For example:
+  ```php
+  $obList = ProductCollection::make()->category([2,5,6]);
+  ```
+
 ## Updates for June 21, 2018
 
 ### [Accessories for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/AccessoriesForShopaholic) plugin.
