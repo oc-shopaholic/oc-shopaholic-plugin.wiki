@@ -20,6 +20,18 @@ The ProductItem class is extended from [ElementItem](https://github.com/lovata/o
   * (array) **offer_id_list** - **active** offer ID list
   * ([OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)) **offer** - collection with **active** offers
   
+## Method List:
+
+### isActive()
+
+Method returns true, if offer is active and not deleted (not trashed).  
+```php
+if ($obProductItem->isActive()) {
+...
+}
+```
+  
+  
 ## Plugin extension "Properties for shopaholic"
 
 **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin adds fields:

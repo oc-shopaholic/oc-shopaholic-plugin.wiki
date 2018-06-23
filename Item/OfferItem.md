@@ -22,6 +22,17 @@ The OfferItem class is extended from [ElementItem](https://github.com/lovata/oc-
   * (string) **currency** - currency value from settings
   * (int) **quantity**
   
+## Method List:
+
+### isActive()
+
+Method returns true, if offer is active and not deleted (not trashed).  
+```php
+if ($obOfferItem->isActive()) {
+...
+}
+```
+
 ## Plugin extension "Properties for shopaholic"
 
 **[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin adds fields:
