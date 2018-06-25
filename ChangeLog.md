@@ -4,6 +4,14 @@
   
 ### **Shopaholic** plugin.
 
+Release version **1.11.1**
+  * Adding "field.additional_category" value to lang files.
+  * Fixed displaying "additional categories" field only for update/preview forms.
+
+## Updates for June 25, 2018
+  
+### **Shopaholic** plugin.
+
 Release version **1.11.0**
   * Adding getPageUrl() method to [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem#getpageurlspagecode--product),
 [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem#getpageurlspagecode--brand) classes.
