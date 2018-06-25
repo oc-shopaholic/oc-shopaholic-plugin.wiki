@@ -5,7 +5,8 @@
 ### **Shopaholic** plugin.
 
 Release version **1.11.0**
-  * Adding getPageUrl() method to ProductItem, BrandItem classes.
+  * Adding getPageUrl() method to [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem#getpageurlspagecode--product),
+[BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem#getpageurlspagecode--brand) classes.
 
 ## Updates for June 22, 2018
   
