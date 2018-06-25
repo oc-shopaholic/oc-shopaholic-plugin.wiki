@@ -13,3 +13,10 @@ The BrandItem class is extended from [ElementItem](https://github.com/lovata/oc-
   * \System\Models\File **preview_image**
   * (string) **description**
   * \October\Rain\Database\Collection|\System\Models\File[] **images**
+
+## Method List:
+
+### getPageUrl($sPageCode = 'brand'')
+  * $sPageCode - page file name
+
+The method returns the URL of the page. The method gets BrandPage component attached on the page and compiles parameter :slug to generate the URL.

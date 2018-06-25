@@ -25,7 +25,8 @@ The CategoryItem class is extended from [ElementItem](https://github.com/lovata/
 ### getPageUrl($sPageCode)
   * $sPageCode - page file name
 
-The method returns the URL of the page. The method gets a list of the CategoryPage components attached on the page and compiles a list of parameters :slug to generate the URL. The CategoryPage components must be attached on the page so that the child categories are higher than the parent categories.
+The method returns the URL of the page. The method gets a list of the CategoryPage components attached on the page and compiles a list of parameters :slug to generate the URL.
+The CategoryPage components must be attached on the page so that the child categories are higher than the parent categories.
 
 ```twig
 title = "Product list"

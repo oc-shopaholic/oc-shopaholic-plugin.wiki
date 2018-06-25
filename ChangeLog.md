@@ -1,5 +1,12 @@
 # Changelog
 
+## Updates for June 25, 2018
+  
+### **Shopaholic** plugin.
+
+Release version **1.11.0**
+  * Adding getPageUrl() method to ProductItem, BrandItem classes.
+
 ## Updates for June 22, 2018
   
 ### **Shopaholic** plugin.

@@ -30,7 +30,36 @@ if ($obProductItem->isActive()) {
 ...
 }
 ```
-  
+
+### getPageUrl($sPageCode = 'product')
+  * $sPageCode - page file name
+
+The method returns the URL of the page. The method gets a list of the ProductPage, BrandPage, CategoryPage components attached on the page and compiles a list of parameters :slug to generate the URL.
+The CategoryPage components must be attached on the page so that the child categories are higher than the parent categories.
+
+```twig
+title = "Product page"
+url = "/catalog/:main_category/:category/:brand/:slug"
+layout = "default"
+meta_title = "Product page"
+is_hidden = 0
+
+[ProductPage]
+slug = "{{ :slug }}"
+slug_required = 1
+
+[BrandPage]
+slug = "{{ :brand }}"
+slug_required = 1
+
+[CategoryPage]
+slug = "{{ :category }}"
+slug_required = 1
+
+[CategoryPage ParentCategoryPage]
+slug = "{{ :main_category }}"
+slug_required = 1
+```
   
 ## Plugin extension "Properties for shopaholic"
 
