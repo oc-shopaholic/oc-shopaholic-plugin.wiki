@@ -19,20 +19,6 @@ Method returns true, if collection has not empty value for property with ID == $
     }
 ```
 
-### notEmpty()
-
-Method removes items with empty value from collection.
-```php
-    $obList = PropertyValueCollection::make([1,2,10,15])->notEmpty();
-```
-
-### unique()
-
-Method removes items with not unique value from collection.
-```php
-    $obList = PropertyValueCollection::make([1,2,10,15])->unique();
-```
-
 ### sort()
 
 Method sorts the elements of a collection by the "value" field.

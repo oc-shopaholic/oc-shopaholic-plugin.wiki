@@ -21,6 +21,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage)
     * [ProductList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductList)
     * [Breadcrumbs](https://github.com/lovata/oc-shopaholic-plugin/wiki/Breadcrumbs)
+  * **Filter for Shopaholic**
+    * [FilterPanel](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPanel)
   * **Orders for Shopaholic**
     * [Cart](https://github.com/lovata/oc-shopaholic-plugin/wiki/Cart)
     * [MakeOrder](https://github.com/lovata/oc-shopaholic-plugin/wiki/MakeOrder)

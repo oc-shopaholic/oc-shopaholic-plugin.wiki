@@ -1,5 +1,15 @@
 # Changelog
 
+## Updates for July 10, 2018
+
+### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
+
+Release version **1.2.0**
+  * Improve performance.
+  * Adding [FilterPanel](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPanel) component.
+Component allows you to render of custom filter panel for different site pages. For example: search results page, brand page with product list, etc.
+  * Added ability to create filter panel with mutually exclusive values of properties. To do this, you can use the isDisabled () method of [PropertyValueItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueItem).
+
 ## Updates for June 25, 2018
   
 ### **Shopaholic** plugin.

@@ -44,41 +44,6 @@ slug = "{{ :parent }}"
 slug_required = 1
 ```
 
-
-## Plugin extension "Properties for shopaholic"
-
-**[Properties for Shopaholic](http://octobercms.com/plugin/lovata-propertiesshopaholic)** plugin adds fields:
-  * (array) product_property_list - array with relation data
-  * (array) offer_property_list - array with relation data
-  * ([PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)) product_property
-  * ([PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)) offer_property
-  
-"product_property" and "offer_property" fields in CategoryItem object returns [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)
-object with sorted active properties for this category.
-
-**Example: render of property list for category**
-  
-```twig
-[CategoryPage]
-slug = "{{ :slug }}"
-==
-
-{# Get category item #}
-{% set obCategory = CategoryPage.get() %}
-<div data-id="{{ obCategory.id }}">
-    <h1>{{ obCategory.name }}</h1>
-    {# Get products proeprty list for category #}
-    {% set obPropertyList = obCategory.product_property %}
-    {% if obPropertyList.isNotEmpty() == true %}
-        <ul>
-            {% for obProperty in obPropertyList if obProperty.hasValue() %}
-                <li>{{ obProperty.name }}: {{ obProperty.property_value.getValueString() }}</li>
-            {% endfor %}
-        </ul>
-    {% endif %}
-</div>
-```
-
 ## Plugin extension "Filter for shopaholic"
 
 **[Filter for Shopaholic](http://octobercms.com/plugin/lovata-filtershopaholic)** plugin adds fields:
@@ -112,7 +77,7 @@ slug = "{{ :slug }}"
             {% set sFilterType = obPropertyList.getFilterType(obProperty.id) %}
             
             {# Get proeprty value list #}
-            {% set obPropertyValueList = obProperty.property_value.sort().unique().notEmpty() %}
+            {% set obPropertyValueList = obProperty.property_value.sort() %}
             
             {# Render filtre with type == checkbox #}
             {% if sFilterType == 'checkbox' %}
