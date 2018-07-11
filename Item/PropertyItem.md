@@ -16,6 +16,8 @@ The PropertyItem class is extended from [ElementItem](https://github.com/lovata/
   * (int) **measure_id**
   * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem) **measure**
   * [PropertyValueCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueCollection) **property_value**
+  * (string) **filter_type**
+  * (string) **filter_name**
   
 ## Method list
 

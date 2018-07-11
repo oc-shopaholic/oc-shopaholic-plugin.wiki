@@ -71,10 +71,10 @@ slug = "{{ :slug }}"
         {% for obProperty in obPropertyList if obProperty.hasValue() %}
             
             {# Render filter name #}
-            <div>{{ obPropertyList.getFilterName(obProperty.id) }}</div>
+            <div>{{ obProperty.filter_name }}</div>
             
             {# Get filter type #}
-            {% set sFilterType = obPropertyList.getFilterType(obProperty.id) %}
+            {% set sFilterType = obProperty.filter_type %}
             
             {# Get proeprty value list #}
             {% set obPropertyValueList = obProperty.property_value.sort() %}

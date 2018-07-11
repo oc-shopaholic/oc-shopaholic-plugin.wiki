@@ -9,15 +9,6 @@ The PropertyValueCollection class is extended from [ElementCollection](https://g
 The PropertyValueCollection class returns arrays of  [PropertyValueItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueItem) class objects.
 
 ## Method List:
-### propertyHasValue($iPropertyID)
-
-Method returns true, if collection has not empty value for property with ID == $iPropertyID.
-```php
-    $obList = PropertyValueCollection::make([1,2,10,15]);
-    if($obList->propertyHasValue(2)) {
-        //...
-    }
-```
 
 ### sort()
 

@@ -10,9 +10,9 @@ The PropertyValueItem class is extended from [ElementItem](https://github.com/lo
   * (int) **id**
   * (string) **value**
   * (string) **slug**
-  * (string) **property_id**
   
 ## Method list
 
-### hasNotEmptyValue()
-The method return true, if value is not empty or value == 0, '0'.
+### isDisabled($obProductList)
+  *  ([ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)) $obProductList - filtered product collection
+The method returns true, if you apply filter with value == $this->slug, then filtered product collection will not be empty.

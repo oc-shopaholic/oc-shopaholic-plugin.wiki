@@ -43,3 +43,21 @@ or [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel) model
 ```php
     $obGroupList = PropertyCollection::make([1,2,10,15])->getGroupList();
 ```
+
+### code($arCodeList)
+  * (array|string) $arCodeList - array or string with property code
+
+Method returns new collection with filtered properties by "code" field.
+```php
+    $obList = PropertyCollection::make([1,2,10,15])->code('test');
+```
+```php
+    $obList = PropertyCollection::make([1,2,10,15])->code(['test', 'main']);
+```
+
+### getByCode($sCode)
+
+Method return [PropertyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyPropertyItem) class object with code value == $sCode.
+```php
+    $obItem = PropertyCollection::make([1,2,10,15])->getByCode('main');
+``` 

@@ -1,6 +1,22 @@
 # Changelog
 
-## Updates for July 10, 2018
+## Updates for July 11, 2018
+
+### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.
+
+Release version **1.3.0**
+  * Logic for storing values of products properties has been changed. Empty property values are not stored in database. Changed database structure.
+  * Add RelationSet model.
+  * Now to display properties of products in backend you need:
+    * Attach properties to property set
+    * Attach property set to category
+    * Attach product to category
+  * Remove relation between Category model and Property model.
+  * Add relation between Category model and PropertySet model.
+  * Add relation between Property model and PropertySet model.
+  * Remove propertyHasValue(), notEmpty(), unique() methods from [PropertyValueCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueCollection) class.
+  * Add PropertySetCollection, PropertySetItem classes.
+  * Add code(), getByCode() methods to [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection) class.
 
 ### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
 
@@ -9,6 +25,8 @@ Release version **1.2.0**
   * Adding [FilterPanel](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPanel) component.
 Component allows you to render of custom filter panel for different site pages. For example: search results page, brand page with product list, etc.
   * Added ability to create filter panel with mutually exclusive values of properties. To do this, you can use the isDisabled () method of [PropertyValueItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyValueItem).
+  * **getFilterType()**, **getFilterName()** methods are deprecated in [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection) class.
+  * **filter_type**, **filter_name** fields are available in [PropertyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyItem) class object.
 
 ## Updates for June 25, 2018
   
