@@ -9,6 +9,14 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
 
 * **Support**
   * **[Changelog](https://github.com/lovata/oc-shopaholic-plugin/wiki/ChangeLog)**
+* **Common**
+  * **[Event list](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList)**
+* **Common**
+  * **[Event list](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList)**
+* **Payment gateways**
+  * **[Integration with your custom payment gateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithCustomPaymentGateway)**
+  * **[AbstractPaymentGateway class](https://github.com/lovata/oc-shopaholic-plugin/wiki/AbstractPaymentGateway)**
+  * **[PaymentGatewayInterface interface](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentGatewayInterface)**
 * **Components**
   * **Shopaholic plugin**
     * [BrandData](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandData)

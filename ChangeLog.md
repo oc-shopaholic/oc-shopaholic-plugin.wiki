@@ -1,5 +1,35 @@
 # Changelog
 
+## Updates for August, 1, 2018
+
+### Update wiki
+
+  * Add documentation [page](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList) by plugin events.
+  * Add documentation by [integration with your custom payment gateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithCustomPaymentGateway).
+  * Add documentation of [AbstractPaymentGateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/AbstractPaymentGateway) class.
+  * Add documentation of [PaymentGatewayInterface](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentGatewayInterface) interface.
+  
+### [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic) plugin.
+
+Release version **1.2.0**
+  * Improved integration with payment gateways. Request to payment gateway is automatically send after order was created. **Requires [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin version 1.7.0 and later**.
+  * Remove **getPaymentGateway()** method from OrderPage component.
+  
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version **1.7.0**
+  * Add ability to send purchase request to payment gateway in MakeOrder component. Request to payment gateway is automatically send if:
+    * Payment method has a payment gateway class that implement PaymentGatewayInterface interface.
+    * **send_purchase_check** flag of payment method object == true
+  * Adds **onPurchase()** method in **[OrderPage]((https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPage))** component. onPurchase() method adds ability to send purchase request to payment gateway from order page.
+  * Add **transaction_id**, **payment_data**, **payment_response** fields to Order model. **payment_data**, **payment_response** fields is **encryptable**.
+  * Add **gateway_id**, **gateway_currency**, **gateway_property**, **before_status_id**, **after_status_id**, **cancel_status_id**, **fail_status_id**, **send_purchase_request** fields to PaymentMethod model. **gateway_property** field is **encryptable**.
+  * Add transaction_id, payment_data_json, payment_response_json fields in Order model form.
+  * Add gateway_id, gateway_currency, before_status, after_status, cancel_status, fail_status, send_purchase_request fields in PaymentMethod model form.
+  * Add [AbstractPaymentGateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/AbstractPaymentGateway) abstract class
+and [PaymentGatewayInterface](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentGatewayInterface) interface for integration with payment gateways.
+  * Adds of shipping price filling from shipping type object, if shipping_price field value from request is empty.
+
 ## Updates for July 11, 2018
 
 ### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.

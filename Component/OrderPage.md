@@ -15,19 +15,6 @@ slug = "{{ :slug }}"
 </div>
 ```
 
-## Plugin extension "Omnipay for Shopaholic"
+### onPurchase()
 
-[Omnipay for Shopaholic](http://octobercms.com/plugin/lovata-omnipayshopaholic) plugin adds methods:
-
-### getPaymentGateway()
-
-Method returns Omnipay gateway object for order
-
-### sendPaymentGateway()
-
-Method sends payment data to gateway and returns gateway response
-
-```php
-
-return $obGateway->purchase($arGatewayData)->send();
-```
+Method adds ability to send purchase request to payment gateway from order page.
