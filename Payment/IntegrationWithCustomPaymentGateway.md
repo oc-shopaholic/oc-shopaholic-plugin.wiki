@@ -15,7 +15,7 @@ Required steps that you need to perform to successfully integrate with your cust
 ```
 * Add your PaymentGateway class. PaymentGateway class should
 extend of [AbstractPaymentGateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/AbstractPaymentGateway) abstract class
-or implement of [PaymentGatewayInterface](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentGatewayInterface) interface
+or implement of [PaymentGatewayInterface](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentGatewayInterface) interface.
 * Extend PaymentMethod model. Add payment gateway class.
 ```php
     PaymentGateway:extend(function ($obElement) {
