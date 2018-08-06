@@ -116,16 +116,34 @@ Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_GET
 });
 ```
 
+### **sshopaholic.payment_method.omnipay.gateway.card_data**
+
+Event allows you to change card data that will be sent to omnipay payment gateway.
+
+For example:
+```php
+Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_GET_PAYMENT_GATEWAY_CARD_DATA, function($obOrder, $obPaymentMethod, $arCardData) {
+    /** @var \Lovata\OrdersShopaholic\Models\Order $obOrder */
+    /** @var \Lovata\OrdersShopaholic\Models\PaymentMethod $obPaymentMethod */
+    /** @var array $arCardData */
+    
+    ...
+    //Change purchase data array
+    ...
+    
+    return $arCardData;
+});
+```
+
 ### **shopaholic.payment_method.omnipay.gateway.cancel_url**
 
 Event allows you to change cancel URL page to be sent to omnipay payment gateway.
 
 For example:
 ```php
-Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_GET_PAYMENT_GATEWAY_CANCEL_URL, function($obOrder, $obPaymentMethod, $arPurchaseData) {
+Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_GET_PAYMENT_GATEWAY_CANCEL_URL, function($obOrder, $obPaymentMethod) {
     /** @var \Lovata\OrdersShopaholic\Models\Order $obOrder */
     /** @var \Lovata\OrdersShopaholic\Models\PaymentMethod $obPaymentMethod */
-    /** @var array $arPurchaseData */
     
     ...
     //Generate redirect URL
@@ -141,15 +159,56 @@ Event allows you to change return URL page to be sent to omnipay payment gateway
 
 For example:
 ```php
-Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_GET_PAYMENT_GATEWAY_RETURN_URL, function($obOrder, $obPaymentMethod, $arPurchaseData) {
+Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_GET_PAYMENT_GATEWAY_RETURN_URL, function($obOrder, $obPaymentMethod) {
     /** @var \Lovata\OrdersShopaholic\Models\Order $obOrder */
     /** @var \Lovata\OrdersShopaholic\Models\PaymentMethod $obPaymentMethod */
-    /** @var array $arPurchaseData */
     
     ...
     //Generate redirect URL
     $sRedirectURL = ...;
     
     return $sRedirectURL;
+});
+```
+
+### **shopaholic.payment_method.omnipay.gateway.process_return_url**
+
+Event allows you to make additional payment processing, when client redirects to "returnUrl" URL.
+
+For example
+```php
+Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_PROCESS_RETURN_URL, function($obOrder, $obPaymentMethod) {
+    /** @var \Lovata\OrdersShopaholic\Models\Order $obOrder */
+    /** @var \Lovata\OrdersShopaholic\Models\PaymentMethod $obPaymentMethod */
+    
+    ...
+});
+```
+
+### **shopaholic.payment_method.omnipay.gateway.process_cancel_url**
+
+Event allows you to make additional payment processing, when client redirects to "cancelUrl" URL.
+
+For example
+```php
+Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_PROCESS_CANCEL_URL, function($obOrder, $obPaymentMethod) {
+    /** @var \Lovata\OrdersShopaholic\Models\Order $obOrder */
+    /** @var \Lovata\OrdersShopaholic\Models\PaymentMethod $obPaymentMethod */
+    
+    ...
+});
+```
+
+### **shopaholic.payment_method.omnipay.gateway.process_notify_url**
+
+Event allows you to make additional payment processing, when client redirects to "notifyUrl" URL.
+
+For example
+```php
+Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_PROCESS_NOTIFY_URL, function($obOrder, $obPaymentMethod) {
+    /** @var \Lovata\OrdersShopaholic\Models\Order $obOrder */
+    /** @var \Lovata\OrdersShopaholic\Models\PaymentMethod $obPaymentMethod */
+    
+    ...
 });
 ```

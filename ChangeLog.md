@@ -1,5 +1,21 @@
 # Changelog
 
+## Updates for August, 6, 2018
+
+### [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic) plugin.
+
+Release version **1.3.0**
+  * Added events for processing requests from payment gateway. ('shopaholic.payment_method.omnipay.gateway.process_return_url', 'shopaholic.payment_method.omnipay.gateway.process_cancel_url', 'shopaholic.payment_method.omnipay.gateway.process_notify_url').
+  * Added event for extending card data ('shopaholic.payment_method.omnipay.gateway.card_data'), before sending it to payment gateway.
+  * Added simple logic for processing 'returnUrl', 'cancelUrl'.
+  * Added saving of data array before sending request to payment gateway.
+  * Added saving of response data, transaction ID and payment token after receiving response from payment gateway.
+  
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version **1.8.0**
+  * Adds "payment_token" field to [Order](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderModel) model. 
+
 ## Updates for August, 1, 2018
 
 ### Update wiki
