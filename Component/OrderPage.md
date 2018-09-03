@@ -11,7 +11,7 @@ slug = "{{ :slug }}"
 {# Get order object #}
 {% set obOrder = OrderPage.get() %}
 <div data-id="{{ obOrder.id }}">
-    <h1>{{ obOrder.number }}</h1>
+    <h1>{{ obOrder.order_number }}</h1>
 </div>
 ```
 

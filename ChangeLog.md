@@ -1,5 +1,17 @@
 # Changelog
 
+## Updates for September, 3, 2018
+
+### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
+
+Release version **1.4.0**
+  * Changed: only property values of active products and offers are stored in the cache for filtration.
+
+### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.
+
+Release version **1.6.0**
+  * Changed: only property values of active products and offers are stored in the cache.
+
 ## Updates for August, 6, 2018
 
 ### [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic) plugin.

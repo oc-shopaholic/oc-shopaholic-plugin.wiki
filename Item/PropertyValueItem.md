@@ -13,6 +13,7 @@ The PropertyValueItem class is extended from [ElementItem](https://github.com/lo
   
 ## Method list
 
-### isDisabled($obProductList)
+### isDisabled($obProductList, $obOfferList = null)
   *  ([ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)) $obProductList - filtered product collection
+  *  ([OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)) $obOfferList - filtered offer collection
 The method returns true, if you apply filter with value == $this->slug, then filtered product collection will not be empty.

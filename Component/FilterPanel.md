@@ -6,9 +6,10 @@ Component allows you to render of custom filter panel for different site pages. 
 
 ## Method list
 
-### getProductPropertyList($arPropertySetList, $obProductList = null)
+### getProductPropertyList($arPropertySetList, $obProductList = null, $obOfferList)
   * (array|string) $arPropertySetList - array with list of property set codes
   * ([ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)) $obProductList - product collection. List of property values will be obtained for this product list.
+  * ([OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)) $obOfferList - offer collection. List of property values will be obtained for this offer list.
 
 **Example: render of filter panel for product property set with code "main"**
   
