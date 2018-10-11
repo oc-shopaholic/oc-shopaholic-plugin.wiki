@@ -26,6 +26,13 @@ Method applies a filter to the field "active" = true  for the elements of a coll
     $obList = OfferCollection::make([1,2,10,15])->active();
 ```
 
+### getTotalQuantity()
+
+The method returns the total quantity of offers.
+```php
+    $iTotalQuantity = OfferCollection::make([1,2,10,15])->getTotalQuantity();
+```
+
 ## Plugin extension "Filter for shopaholic"
 
 **[Filter for Shopaholic](http://octobercms.com/plugin/lovata-filtershopaholic)** plugin adds methods:

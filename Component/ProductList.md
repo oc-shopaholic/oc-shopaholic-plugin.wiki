@@ -68,9 +68,6 @@ Get collection of products, apply filter by flag "active" and category ID + [Pag
 {% endif %}
 ```
 
-### getAvailableSorting()
-Get array with available sorting keys ([see](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection#sortssorting)).
-
 ### getSorting()
 Get active sorting key value.
 

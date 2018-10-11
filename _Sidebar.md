@@ -19,6 +19,9 @@
   * [ProductData](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductData)
   * [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage)
   * [ProductList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductList)
+  * [PromoBlockData](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockData)
+  * [PromoBlockPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockPage)
+  * [PromoBlockList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockList)
   * [Breadcrumbs](https://github.com/lovata/oc-shopaholic-plugin/wiki/Breadcrumbs)
   * **Filter for Shopaholic**
   * [FilterPanel](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPanel)
@@ -41,6 +44,7 @@
   * [Category](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryModel)
   * [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel)
   * [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel)
+  * [PromoBlock](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockModel)
   * **Orders for Shopaholic**
   * [CartPosition](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionModel)
   * [Order](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderModel)
@@ -62,6 +66,7 @@
   * [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem)
   * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
   * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
+  * [PromoBlockItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockItem)
   * **Orders for Shopaholic**
   * [CartPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem)
   * [OrderItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderItem)
@@ -84,6 +89,7 @@
   * [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection)
   * [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)
   * [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)
+  * [PromoBlockCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockCollection)
   * **Filter for Shopaholic**
   * [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
   * **Orders for Shopaholic**

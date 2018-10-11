@@ -19,7 +19,6 @@ slug = "{{ :slug }}"
     {% endif %}
     <span>Category: {{ obProduct.category.name }}</span>
     <span>Brand: {{ obProduct.brand.name }}</span>
-    <span>Brand: {{ obProduct.brand.name }}</span>
     {% set obOffer = obProduct.offer.first() %}
     {% if obOffer.isNotEmpty()%}  
         <span>Price: {{ obOffer.price }} {{ obOffer.currency }}</span>

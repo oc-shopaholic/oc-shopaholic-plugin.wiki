@@ -1,5 +1,18 @@
 # Event list
 
+## Currency
+
+### **shopaholic.currency.get_active_value**
+
+The event allows you to set active currency value
+
+For example:
+```php
+Event::listen(\Lovata\Shopaholic\Classes\Helper\CurrencyHelper::EVENT_GET_ACTIVE_CURRENCY_VALUE, function() {
+    return 'BYN';
+});
+```
+
 ## Product
 
 ### **shopaholic.sorting.get.list**
@@ -61,6 +74,44 @@ For example:
 Event::listen(\Lovata\OrdersShopaholic\Classes\Processor\OrderProcessor::EVENT_ORDER_CREATED, function($obOrder) {
     ...
 });
+```
+
+## Promo block
+
+### **shopaholic.promo_block.get.product.list**
+
+The event allows you to extend the list of products for promo block
+
+For example:
+```php
+Event::listen(\Lovata\Shopaholic\Models\PromoBlock::EVENT_GET_PRODUCT_LIST, function($obPromoBlock) {
+    $arProductIDList = ...
+    
+    return $arProductIDList;
+});
+```
+
+### **shopaholic.promo_block.sorting.get.list**
+
+Event allows you to quickly add custom sorting for list of promo blocks ([PromoBlockCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockCollection) class, sort() method)
+
+For example:
+```php
+Event::listen('shopaholic.promo_block.sorting.get.list', function($sSorting) {
+    if ($sSorting != 'my_custom_sorting') {
+        return null;
+    }
+    
+    //Get array with promo block ID list for your custom sorting
+    $arElementIDList = ...;
+    
+    return $arElementIDList;
+});
+```
+
+**You need to add cache clearing for your custom sorting**
+```php
+    \Lovata\Shopaholic\Classes\Store\PromoBlockListStore->sorting->clear('my_custom_sorting');
 ```
 
 ## Payment gateways

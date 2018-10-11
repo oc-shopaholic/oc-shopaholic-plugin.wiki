@@ -55,6 +55,22 @@ Method applies a filter by the brand ID.
     $obList = ProductCollection::make()->brand(2);
 ```
 
+### promo($iPromoBlockID)
+  * $iPromoBlockID - promo block ID
+
+Method applies a filter by the promo block ID. The method uses **shopaholic.promo_block.get.product.list** event to extend the list of products.
+```php
+    $obList = ProductCollection::make()->promo(2);
+```
+
+### promoBlock($iPromoBlockID)
+  * $iPromoBlockID - promo block ID
+
+Method applies a filter by the promo block ID.
+```php
+    $obList = ProductCollection::make()->promoBlock(2);
+```
+
 ### getOfferMinPrice()/getOfferMaxPrice()
 
 Method returns object of [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class with min/max price value
@@ -184,4 +200,51 @@ Method returns the list of products added to the compare.
 Method returns the list of viewed products.
 ```php
     $obList = ProductCollection::make()->viewed()->active();
+```
+
+## Plugin extension "Wish list for shopaholic"
+
+**[Wish list for Shopaholic](http://octobercms.com/plugin/lovata-wishlistshopaholic)** plugin adds method:
+
+### wishList()
+
+Method returns the list of products from user wish list.
+```php
+    $obList = ProductCollection::make()->wishList()->active();
+```
+
+## Plugin extension "Discounts for shopaholic"
+
+**[Discounts for Shopaholic](http://octobercms.com/plugin/lovata-discountsshopaholic)** plugin adds method:
+
+### discount($iDiscountID)
+  * $iDiscountID - discount ID
+
+Method applies a filter by the discount ID.
+```php
+    $obList = ProductCollection::make()->discount(2);
+```
+
+## Plugin extension "Coupons for shopaholic"
+
+**[Coupons for Shopaholic](http://octobercms.com/plugin/lovata-couponsshopaholic)** plugin adds method:
+
+### couponGroup($iCouponGroupID)
+  * $iCouponGroupID - coupon group ID
+
+Method applies a filter by the coupon group ID.
+```php
+    $obList = ProductCollection::make()->couponGroup(2);
+```
+
+## Plugin extension "Campaigns for shopaholic"
+
+**[Campaigns for Shopaholic](http://octobercms.com/plugin/lovata-campaignsshopaholic)** plugin adds method:
+
+### campaign($iCampaignID)
+  * $iCampaignID - campaign ID
+
+Method applies a filter by the campaign ID.
+```php
+    $obList = ProductCollection::make()->campaign(2);
 ```

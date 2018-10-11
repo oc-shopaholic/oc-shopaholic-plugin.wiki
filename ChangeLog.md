@@ -1,5 +1,18 @@
 # Changelog
 
+## Updates for September, 11, 2018
+
+### Shopaholic plugin.
+
+Release version **1.13.0**
+  * Added [PromoBlock](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockModel) model. Promo blocks are sections of content that you can place throughout your eCommerce website and advertise products, offers, discounts, campaigns, and other activity.
+  * Added [PromoBlockItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockItem) class.
+  * Added [PromoBlockCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockCollection) class.
+  * Added [PromoBlockData](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockData), [PromoBlockPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockPage), [PromoBlockList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockList) components.
+  * **promo($iPromoBlockID)**, **promoBlock($iPromoBlockID)** methods added to [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class.
+  * **getTotalQuantity()** method added to [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection) class.
+  * Added **shopaholic.currency.get_active_value** event. The event allows you to set active currency value. By default, the currency value will be taken from the settings.
+
 ## Updates for September, 3, 2018
 
 ### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
