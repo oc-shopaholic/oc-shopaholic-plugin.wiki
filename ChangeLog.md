@@ -1,6 +1,6 @@
 # Changelog
 
-## Updates for September, 11, 2018
+## Updates for October, 11, 2018
 
 ### Shopaholic plugin.
 
