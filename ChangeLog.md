@@ -1,6 +1,6 @@
 # Changelog
 
-## Updates for September, 14, 2018
+## Updates for October, 14, 2018
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
 
