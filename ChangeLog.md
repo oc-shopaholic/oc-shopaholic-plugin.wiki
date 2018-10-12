@@ -1,6 +1,31 @@
 # Changelog
 
-## Updates for September, 11, 2018
+## Updates for September, 14, 2018
+
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version 1.11.0
+  * Added **[22 promo mechanisms](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismList)** that may affect total price of the order. These can be discounts without checking any conditions or discounts with checking conditions for count of offer/positions/products, etc. Promo mechanisms can be used to change the total price of the order using different logic: applying of coupons, sales, loyalty system, personal discounts, etc. 
+  * Added discount log, manager, active_task, completed_task fields to Order form in backend.
+  * Added the ability to save the user's shipping/billing address when creating an order through [MakeOrder](https://github.com/lovata/oc-shopaholic-plugin/wiki/MakeOrder) component.
+  * Added onSetShippingType(), onGetData(), getTotalPrice(), getTotalPriceValue(), getOldTotalPrice(), getOldTotalPriceValue(), getDiscountTotalPrice(), getDiscountTotalPriceValue(), getTotalPriceData() method to [Cart](https://github.com/lovata/oc-shopaholic-plugin/wiki/Cart) component.
+  * The methods of the [Cart](https://github.com/lovata/oc-shopaholic-plugin/wiki/Cart) component now always return an object with information about the state of the basket with lists of positions and price information.
+  * Added **shopaholic.order.find_user_before_create**, **shopaholic.order.user_created**, **shopaholic.order.get_redirect_url**, **shopaholic.order.update_data**, **shopaholic.order.before_create**, **shopaholic.order.after_create**,  **shopaholic.order.get_shipping_price** events.
+  * Added **old_shipping_price**, **old_shipping_price_value**, **discount_shipping_price**, **discount_shipping_price_value**, **shipping_price_data**, **old_total_position_price**, **old_total_position_price_value**, **discount_total_position_price**, **discount_total_position_price_value**, **total_position_price_data**, **old_total_price**, **old_total_price_value**, **discount_total_price**, **discount_total_price_value**, **total_price_data** fields to [OrderItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderItem) class.
+  * Added **old_total_price**, **old_total_price_value**, **discount_total_price**, **discount_total_price_value**, **price_data** fields to [OrderPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionItem) class.
+  * Added **old_price**, **old_price_value**, **discount_price**, **discount_price_value**, **price_data** fields to [CartPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem) class.
+  * Added **old_price**, **old_price_value**, **discount_price**, **discount_price_value**, **price_data** fields to [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem) class.
+  * Added the ability to create, edit, delete **user shipping/billing addresses**. Added the ability to save the addresses when creating an order.
+  * Added the ability to create tasks related to orders or users. In the task, manager can set notification email to send it to manager email.
+  * Added [UserAddress](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddressModel) model. Added [UserAddress](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddress) component. [UserAddressItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddressItem), [UserAddressCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddressCollection) classes.
+  * Added **address** attribute to UserItem class (Buddies plugin).
+  * Added **order** relation to User model.
+  * Added **address** relation to User model. Added **address_list** attribute to User model.
+  * Added **task**, **active_task**, **completed_task** relations to User model.
+  * Added **order**, **active_task**, **completed_task** fields to User form in backend.
+  * Added **shopaholic:order.send_manager_notification** artisan command. The command can be used to automatically send email notifications to order managers.
+  * Added getOldTotalPrice(), getOldTotalPriceValue(), getDiscountTotalPrice(), getDiscountTotalPriceValue(), getTotalQuantity() methods in [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection) class.
+  
 
 ### Shopaholic plugin.
 

@@ -13,12 +13,17 @@ The OrderPositionItem class is extended from [ElementItem](https://github.com/lo
   * (string) **item_type** - related element model class (morphTo relation)
   * (string) **type** - related element type ('offer')
   * (int) **quantity**
-  * (string) **price** - formatted price string (**"10,05"**)
-  * (float) **price_value** - float price value (**10.05**)
-  * (string) **old_price** - formatted price string (**"10,55"**)
-  * (float) **old_price_value** - float price value (**10.55**)
-  * (string) **total_price** - formatted price string (**"20,1"**)
-  * (float) **total_price_value** - float price value (**20.1**)
+  * (string) **price** - formatted price string per unit at the time of purchase (**"10,50"**)
+  * (float) **price_value** - float price value per unit at the time of purchase (**10.50**)
+  * (string) **old_price** - formatted old price string per unit at the time of purchase (**"12,50"**)
+  * (float) **old_price_value** - float old price value per unit at the time of purchase (**12.50**)
+  * (string) **total_price** - formatted order total price string (**"25,50"**)
+  * (float) **total_price_value** - float order total price value (**25.5**)
+  * (string) **old_total_price** - formatted order total old price string, without discounts (**"31,50"**)
+  * (float) **old_total_price_value** - float order total old price value, without discounts (**31.5**)
+  * (string) **discount_total_price** - formatted order total discount price string (**"5,00"**)
+  * (float) **discount_total_price_value** - float order total discount price value (**5**)
+  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **price_data**
   * (string) **currency** - currency value from settings
   * (array) **property**
   * (string) **code**

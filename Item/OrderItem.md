@@ -14,12 +14,27 @@ The OrderItem class is extended from [ElementItem](https://github.com/lovata/oc-
   * (int) **status_id**
   * (int) **payment_method_id**
   * (int) **shipping_type_id**
-  * (string) **shipping_price** - formatted price string (**"10,50"**)
-  * (float) **shipping_price_value** - float price value (**10.5**)
-  * (string) **position_total_price** - formatted price string (**"120,05"**)
-  * (float) **position_total_price_value** - float price value (**120.05**)
-  * (string) **total_price** - formatted price string (**"130,55"**)
-  * (float) **total_price_value** - float price value (**130.55**)
+  * (string) **shipping_price** - formatted shipping price string (**"10,50"**)
+  * (float) **shipping_price_value** - float shipping price value (**10.5**)
+  * (string) **old_shipping_price** - formatted old shipping price string (**"12,50"**)
+  * (float) **old_shipping_price_value** - float old shipping price value (**12.5**)
+  * (string) **discount_shipping_price** - formatted shipping discount price string (**"2,00"**)
+  * (float) **discount_shipping_price_value** - float shipping discount price value (**2**)
+  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **shipping_price_data**
+  * (string) **position_total_price** - formatted position total price string (**"120,05"**)
+  * (float) **position_total_price_value** - float position total price value (**120.05**)
+  * (string) **old_position_total_price** - formatted position total old price string (**"125,05"**)
+  * (float) **old_position_total_price_value** - float position total old price value (**125.05**)
+  * (string) **discount_position_total_price** - formatted position total discount price string (**"5,00"**)
+  * (float) **discount_position_total_price_value** - float position total discount price value (**5**)
+  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **position_total_price_data**
+  * (string) **total_price** - formatted order total price string (**"130,55"**)
+  * (float) **total_price_value** - float order total price value (**130.55**)
+  * (string) **old_total_price** - formatted order total old price string (**"137,55"**)
+  * (float) **old_total_price_value** - float order total old price value (**137.55**)
+  * (string) **discount_total_price** - formatted order total discount price string (**"7,00"**)
+  * (float) **discount_total_price_value** - float order total discount price value (**7**)
+  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **total_price_data**
   * (array) **property**
   * (array) **order_position_id**
   * (\October\Rain\Argon\Argon) **created_at**

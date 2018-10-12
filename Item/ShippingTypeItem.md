@@ -11,6 +11,11 @@ The ShippingTypeItem class is extended from [ElementItem](https://github.com/lov
   * (string) **name**
   * (string) **code**
   * (string) **preview_text**
-  * (string) **price** - formatted price string (**"5,95"**)
-  * (float) **price_value** - float price value (**5.95**)
+  * (string) **price** - formatted price string (**"5,50"**)
+  * (float) **price_value** - float price value (**5.5**)
+  * (string) **old_price** - formatted price string, without discounts (**"7,50"**)
+  * (float) **old_price_value** - float price value, without discounts (**7.5**)
+  * (string) **discount_price** - formatted discount price string (**"2,00"**)
+  * (float) **discount_price_value** - float discount price value (**2**)
+  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **price_data**
   * (string) **currency** - currency value from settings

@@ -85,9 +85,10 @@ $.request('Cart::onClear', {
 });
 ```
 
-### get()
+### get($obShippingType = null)
 
 Method returns [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection) class object.
+You can pass active sipping type object to the method to get the total cost of the order with shipping price.
 **Example:**
 
 ```twig
@@ -106,4 +107,75 @@ Method returns [CartPositionCollection](https://github.com/lovata/oc-shopaholic-
 {% else %}
  <div>Cart is empty</div>
 {% endif %}
+```
+
+### onSetShippingType()
+
+Method allows you to send ajax request with ID of active shipping type and get updated cart data
+
+```javascript
+
+//Send ajax request and update cart data
+$.request('Cart::onSetShippingType', {
+    'data': {'shipping_type_id': iActiveShippingTypeID},
+    success: function(response) {
+        updateCart(response);
+    }
+});
+```
+
+### getTotalPrice()
+
+Method returns formatted total price string (**"1 450,95"**)
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getTotalPrice();
+```
+
+### getTotalPriceValue()
+
+Method returns float total price value (**1450.95**)
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getTotalPriceValue();
+```
+
+### getOldTotalPrice()
+
+Method returns formatted total price string without discounts (**"1 650,95"**)
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getOldTotalPrice();
+```
+
+### getOldTotalPriceValue()
+
+Method returns float total price value without discounts (**1650.95**)
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getOldTotalPriceValue();
+```
+
+### getDiscountTotalPrice()
+
+Method returns formatted discount price string (**"200,00"**)
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getDiscountTotalPrice();
+```
+
+### getDiscountTotalPriceValue()
+
+Method returns float discount price value (**200**)
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getDiscountTotalPriceValue();
+```
+
+### getTotalPriceData()
+
+Method returns [PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer)) class object.
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getTotalPriceData();
 ```

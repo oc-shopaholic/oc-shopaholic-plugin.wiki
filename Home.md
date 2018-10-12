@@ -11,6 +11,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * **[Changelog](https://github.com/lovata/oc-shopaholic-plugin/wiki/ChangeLog)**
 * **Common**
   * **[Event list](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList)**
+  * **[Command list](https://github.com/lovata/oc-shopaholic-plugin/wiki/CommandList)**
+  * **[Promo mechanism list](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismList)**
 * **Common**
   * **[Event list](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList)**
 * **Payment gateways**
@@ -41,6 +43,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [PaymentMethodList](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodList)
     * [ShippingTypeList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeList)
     * [StatusList](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusTypeList)
+    * [UserAddress](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddress)
   * **Reviews for Shopaholic**
     * [MakeReview](https://github.com/lovata/oc-shopaholic-plugin/wiki/MakeReview)
   * **Tags for Shopaholic**
@@ -60,6 +63,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [OrderPosition](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionModel)
     * [PaymentMethod](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodModel)
     * [ShippingType](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeModel)
+    * [UserAddress](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddressModel)
   * **Properties for Shopaholic**
     * [Group](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupModel)
     * [Measure](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureModel)
@@ -83,6 +87,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [PaymentMethodItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodItem)
     * [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem)
     * [StatusItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusItem)
+    * [UserAddressItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddressItem)
   * **Properties for Shopaholic**
     * [GroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupItem)
     * [MeasureItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/MeasureItem)
@@ -108,6 +113,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [PaymentMethodCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodCollection)
     * [ShippingTypeCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeCollection)
     * [StatusCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/StatusCollection)
+    * [UserAddressCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/UserAddressCollection)
   * **Properties for Shopaholic**
     * [GroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyGroupCollection)
     * [PropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertyCollection)

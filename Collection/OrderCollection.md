@@ -1,6 +1,6 @@
 # OrderCollection class
 
-The class allows to work with a cached list of cart elements.
+The class allows to work with a cached list of orders.
 
 OrderCollection class is available in **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin.
 
@@ -9,12 +9,15 @@ The OrderCollection class is extended from [ElementCollection](https://github.co
 The OrderCollection class returns arrays of  [OrderItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderItem) class objects.
 
 ## Method List:
-### user($iUserID)
-  * $iUserID - user ID
+### user($iUserID = null)
+  * $iUserID - user ID, by default $iUserID == ID of authorized user
 
 Method applies a filter by the user ID.
 ```php
     $obList = OrderCollection::make()->user(2);
+```
+```php
+    $obList = OrderCollection::make()->user();
 ```
 
 ### status($iStatusID, $iUserID = null)
