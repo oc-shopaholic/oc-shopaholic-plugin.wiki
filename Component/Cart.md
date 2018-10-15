@@ -179,3 +179,42 @@ Method returns [PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/
     $obList = CartPositionCollection::make([1,2,10,15]);
     echo $obList->getTotalPriceData();
 ```
+
+## Plugin extension "Coupons for shopaholic"
+
+**[Coupons for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponsForShopaholic)** plugin adds methods:
+
+### onAddCoupon()
+
+Method attach coupon to cart.
+**Example:**
+
+```javascript
+$.request('Cart::onAddCoupon', {
+    'data': {'coupon': 'XXYY-XXZZ-YYZZ'}
+});
+```
+
+### onRemoveCoupon()
+
+Method detach coupon from cart.
+**Example:**
+
+```javascript
+$.request('Cart::onRemoveCoupon', {
+    'data': {'coupon': 'XXYY-XXZZ-YYZZ'}
+});
+```
+
+### onClearCouponList()
+
+Method remove all attached coupons from cart.
+**Example:**
+
+```javascript
+$.request('Cart::onClearCouponList');
+```
+
+### getAppliedCouponList()
+
+Method returns collection of applied coupons

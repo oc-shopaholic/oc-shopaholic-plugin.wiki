@@ -58,6 +58,9 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel)
     * [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel)
     * [PromoBlock](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockModel)
+  * **Coupons for Shopaholic**
+    * [Coupon](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponModel)
+    * [CouponGroup](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponGroupModel)
   * **Orders for Shopaholic**
     * [CartPosition](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionModel)
     * [Order](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderModel)
@@ -81,6 +84,9 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
     * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
     * [PromoBlockItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockItem)
+  * **Coupons for Shopaholic**
+    * [CouponItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponItem)
+    * [CouponGroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponGroupItem)
   * **Orders for Shopaholic**
     * [CartPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem)
     * [OrderItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderItem)
@@ -105,6 +111,9 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)
     * [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)
     * [PromoBlockCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockCollection)
+  * **Coupons for Shopaholic**
+    * [CouponCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponCollection)
+    * [CouponGroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponGroupCollection)
   * **Filter for Shopaholic**
     * [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
   * **Orders for Shopaholic**
