@@ -5,6 +5,7 @@
 * **Common**
   * **[Event list](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList)**
   * **[Command list](https://github.com/lovata/oc-shopaholic-plugin/wiki/CommandList)**
+  * **[Promo mechanism](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismCommon)**
   * **[Promo mechanism list](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismList)**
 * **Payment gateways**
   * **[Integration with your custom payment gateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithCustomPaymentGateway)**

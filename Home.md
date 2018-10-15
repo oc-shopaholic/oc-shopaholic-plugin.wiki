@@ -12,6 +12,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
 * **Common**
   * **[Event list](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList)**
   * **[Command list](https://github.com/lovata/oc-shopaholic-plugin/wiki/CommandList)**
+  * **[Promo mechanism](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismCommon)**
   * **[Promo mechanism list](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismList)**
 * **Common**
   * **[Event list](https://github.com/lovata/oc-shopaholic-plugin/wiki/EventList)**
