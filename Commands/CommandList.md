@@ -1,4 +1,4 @@
-# Artisan command class
+# Artisan command list
 
 ## **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin
 

@@ -1,6 +1,6 @@
-# Cart component
+# UserAddress component
 
-Cart component is available in **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin.
+UserAddress component is available in **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin.
 
 The component allows to create/update/remove user addresses.
 
