@@ -65,3 +65,13 @@ slug = "{{ :slug }}"
     {% endif %}
 </div>
 ```
+
+## Plugin extension "Discounts for shopaholic"
+
+**[Discounts for Shopaholic](http://octobercms.com/plugin/lovata-discountsshopaholic)** plugin adds fields:
+  * (string) discount_price
+  * (float) discount_price_value
+  * (int) discount_id
+  * ([DiscountItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/DiscountItem)) discount
+  * (float) discount_value
+  * (string) discount_type - Available values: fixed, percent.

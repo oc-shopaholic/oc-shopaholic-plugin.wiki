@@ -63,6 +63,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * **Campaigns for Shopaholic**
     * [Coupon](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponModel)
     * [CouponGroup](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponGroupModel)
+  * **Discounts for Shopaholic**
+    * [Discount](https://github.com/lovata/oc-shopaholic-plugin/wiki/DiscountModel)
   * **Orders for Shopaholic**
     * [CartPosition](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionModel)
     * [Order](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderModel)
@@ -91,6 +93,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * **Coupons for Shopaholic**
     * [CouponItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponItem)
     * [CouponGroupItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponGroupItem)
+  * **Discounts for Shopaholic**
+    * [DiscountItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/DiscountItem)
   * **Orders for Shopaholic**
     * [CartPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem)
     * [OrderItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderItem)
@@ -122,6 +126,8 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
     * [CouponGroupCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponGroupCollection)
   * **Filter for Shopaholic**
     * [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
+  * **Discounts for Shopaholic**
+    * [DiscountCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/DiscountCollection)
   * **Orders for Shopaholic**
     * [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection)
     * [OrderCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderCollection)
@@ -143,6 +149,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * [Campaigns for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CampaignsForShopaholic)
   * [Compare for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CompareForShopaholic)
   * [Coupons for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CouponsForShopaholic)
+  * [Discounts for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/DiscountsForShopaholic)
   * [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic)
   * [Omnipay for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OmnipayForShopaholic)
   * [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic)
