@@ -218,3 +218,9 @@ $.request('Cart::onClearCouponList');
 ### getAppliedCouponList()
 
 Method returns collection of applied coupons
+
+**[Campaigns for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CampaignsForShopaholic)** plugin adds method:
+
+### getAppliedCampaignList()
+
+Method returns collection of applied campaigns
