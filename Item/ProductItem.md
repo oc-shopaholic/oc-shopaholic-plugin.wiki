@@ -19,6 +19,8 @@ The ProductItem class is extended from [ElementItem](https://github.com/lovata/o
   * [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem) brand
   * (array) **offer_id_list** - **active** offer ID list
   * ([OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)) **offer** - collection with **active** offers
+  * (array) **additional_category_id**
+  * ([CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection)) **additional_category** - collection of additional categories
   
 ## Method List:
 

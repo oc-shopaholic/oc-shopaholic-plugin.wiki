@@ -1,5 +1,12 @@
 # Changelog
 
+## Updates for October, 21, 2018
+
+### Shopaholic plugin.
+
+Release version **1.14.0**
+  * Added "additional_category" field to [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem) class.
+
 ## Updates for October, 15, 2018
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
