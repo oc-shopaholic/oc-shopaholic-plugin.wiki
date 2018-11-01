@@ -1,5 +1,12 @@
 # Changelog
 
+## Updates for November, 1, 2018
+
+### Shopaholic plugin.
+
+Release version **1.15.0**
+  * Added import product, offers, categories, brands from CSV file in backend.
+
 ## Updates for October, 21, 2018
 
 ### Shopaholic plugin.
