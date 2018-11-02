@@ -1,5 +1,15 @@
 # Changelog
 
+## Updates for November, 2, 2018
+
+### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.
+
+Release version **1.7.0**
+  * Added import properties from CSV file in backend.
+  * Added import property values of products/offers from CSV file in backend.
+  * Added supported types of properties: number, rich editor, single checkbox, switch, balloon selector, tag list, radio.
+  * Adding ability to use multilanguage for fields with type select/checkbox list.
+
 ## Updates for November, 1, 2018
 
 ### Shopaholic plugin.
