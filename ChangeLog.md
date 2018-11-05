@@ -1,5 +1,12 @@
 # Changelog
 
+## Updates for November, 5, 2018
+
+### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
+
+Release version **1.5.0**
+  * Added filterByDiscount(), filterByQuantity() methods to [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection) class.
+
 ## Updates for November, 2, 2018
 
 ### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.

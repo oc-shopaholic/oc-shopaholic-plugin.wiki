@@ -48,6 +48,20 @@ If $fStopPrice and $fStartPrice has empty value, then method isn't  apply a filt
     $obList = OfferCollection::make([1,2,10,15])->filterByPrice(10, 15);
 ```
 
+### filterByDiscount()
+
+Method applies a filter and returns offer list with offers that have a discount.
+```php
+    $obList = OfferCollection::make([1,2,10,15])->filterByDiscount();
+```
+
+### filterByQuantity()
+
+Method applies a filter and returns offer list with offers that have a quantity value > 0.
+```php
+    $obList = OfferCollection::make([1,2,10,15])->filterByQuantity();
+```
+
 ### filterByProperty($arFilterList, $obPropertyList)
   * $arFilterList - array with filter values
   * $obPropertyList - object [FilterPropertyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterPropertyCollection)
