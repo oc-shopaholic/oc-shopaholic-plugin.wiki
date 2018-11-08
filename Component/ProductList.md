@@ -128,3 +128,35 @@ Methods clears the list of viewed products
 ```javascript
 $.request('ProductData::onClearViewedProductList');
 ```
+
+## Plugin extension "Wish list for shopaholic"
+
+**[Wish list for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/WishListForShopaholic)** plugin adds methods:
+
+### onAddToWishList()
+
+Methods adds product to wish list
+
+```javascript
+$.request('ProductData::onAddToWishList', {
+    data: {'product_id': 10}
+});
+```
+
+### onRemoveFromWishList()
+
+Methods removes product from wish list
+
+```javascript
+$.request('ProductData::onRemoveFromWishList', {
+    data: {'product_id': 10}
+});
+```
+
+### onClearWishList()
+
+Methods clears the list of products added to the wish list
+
+```javascript
+$.request('ProductData::onClearWishList');
+```

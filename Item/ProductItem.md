@@ -217,3 +217,22 @@ slug = "{{ :slug }}"
     <div>in compare</div>
 {% endif %}
 ```
+
+## Plugin extension "Wish list for shopaholic"
+
+**[Wish list for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/WishListForShopaholic)** plugin adds method:
+
+### inWishList()
+
+Method returns true if the product is added in wish list.
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}
+{% set obProduct = ProductPage.get() %}
+{% if obProduct.inWishList() %}
+    <div>in wish list</div>
+{% endif %}
+```

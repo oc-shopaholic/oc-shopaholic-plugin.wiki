@@ -152,4 +152,5 @@
   * [Sphinx for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/SphinxForShopaholic)
   * [Tags for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/TagsForShopaholic)
   * [Viewed products for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/ViewedProductsForShopaholic)
+  * [Wish list for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/WishListForShopaholic)
   * [Integration with User plugins](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithUserPlugin)
