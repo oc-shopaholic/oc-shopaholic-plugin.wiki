@@ -19,7 +19,8 @@ var data = {
         {'offer_id': 2, 'quantity': 4, 'property': {'double_cheese': true}},
         {'offer_id': 5, 'quantity': 1, 'property': {'double_cheese': false}},
         {'offer_id': 10, 'quantity': 1, 'property': {'double_cheese': true}}
-    ]
+    ],
+    'shipping_type_id': 4
 };
 
 //Send ajax request and update cart items
@@ -42,7 +43,8 @@ var data = {
         {'offer_id': 2, 'quantity': 4},
         {'offer_id': 5, 'quantity': 1},
         {'offer_id': 10, 'quantity': 1}
-    ]
+    ],
+    'shipping_type_id': 4
 };
 
 //Send ajax request and update cart items
@@ -61,7 +63,8 @@ Method removes offers from cart.
 
 //Prepare array with offers ID
 var data = {
-    'cart': [2,10]
+    'cart': [2,10],
+    'shipping_type_id': 4
 };
 
 //Send ajax request and update cart items
@@ -127,57 +130,54 @@ $.request('Cart::onSetShippingType', {
 ### getTotalPrice()
 
 Method returns formatted total price string (**"1 450,95"**)
-```php
-    $obList = CartPositionCollection::make([1,2,10,15]);
-    echo $obList->getTotalPrice();
+```twig
+{{ Cart.getTotalPrice() }}
 ```
 
 ### getTotalPriceValue()
 
 Method returns float total price value (**1450.95**)
-```php
-    $obList = CartPositionCollection::make([1,2,10,15]);
-    echo $obList->getTotalPriceValue();
+```twig
+{{ Cart.getTotalPriceValue() }}
 ```
 
 ### getOldTotalPrice()
 
 Method returns formatted total price string without discounts (**"1 650,95"**)
-```php
-    $obList = CartPositionCollection::make([1,2,10,15]);
-    echo $obList->getOldTotalPrice();
+```twig
+{{ Cart.getOldTotalPrice() }}
 ```
 
 ### getOldTotalPriceValue()
 
 Method returns float total price value without discounts (**1650.95**)
-```php
-    $obList = CartPositionCollection::make([1,2,10,15]);
-    echo $obList->getOldTotalPriceValue();
+```twig
+{{ Cart.getOldTotalPriceValue() }}
 ```
 
 ### getDiscountTotalPrice()
 
 Method returns formatted discount price string (**"200,00"**)
-```php
-    $obList = CartPositionCollection::make([1,2,10,15]);
-    echo $obList->getDiscountTotalPrice();
+```twig
+{{ Cart.getDiscountTotalPrice() }}
 ```
 
 ### getDiscountTotalPriceValue()
 
 Method returns float discount price value (**200**)
-```php
-    $obList = CartPositionCollection::make([1,2,10,15]);
-    echo $obList->getDiscountTotalPriceValue();
+```twig
+{{ Cart.getDiscountTotalPriceValue() }}
 ```
 
 ### getTotalPriceData()
 
 Method returns [PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer)) class object.
-```php
-    $obList = CartPositionCollection::make([1,2,10,15]);
-    echo $obList->getTotalPriceData();
+
+### getCurrency()
+
+Method returns currency value from settings
+```twig
+{{ Cart.getCurrency() }}
 ```
 
 ## Plugin extension "Coupons for shopaholic"

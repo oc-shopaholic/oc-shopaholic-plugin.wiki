@@ -1,5 +1,14 @@
 # Changelog
 
+## Updates for November, 9, 2018
+
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version 1.14.0
+  * Added getCurrency() method in Cart component.
+  * Improved parameter generation for redirecting to order page in MakeOrder component.
+  * Added shipping_type_id parameter processing in onAdd, onUpdate, onRemove methods (Cart component).
+
 ## Updates for November, 5, 2018
 
 ### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
