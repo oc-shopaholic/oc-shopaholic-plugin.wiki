@@ -171,7 +171,7 @@ Method returns float discount price value (**200**)
 
 ### getTotalPriceData()
 
-Method returns [PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer)) class object.
+Method returns [PriceContainer](https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer) class object.
 
 ### getCurrency()
 

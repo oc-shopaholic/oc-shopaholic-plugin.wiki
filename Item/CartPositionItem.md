@@ -18,7 +18,7 @@ The CartPositionItem class is extended from [ElementItem](https://github.com/lov
   * (float) **old_price_value** - float price value, without discounts (**1650.95**)
   * (string) **discount_price** - formatted discount price string (**"200,00"**)
   * (float) **discount_price_value** - float discount price value (**200**)
-  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **price_data**
+  * ([PriceContainer](https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer)) **price_data**
   * (string) **currency** - currency value from settings
   * (array) **property**
   * ([OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)) **item**

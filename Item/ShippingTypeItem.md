@@ -17,5 +17,5 @@ The ShippingTypeItem class is extended from [ElementItem](https://github.com/lov
   * (float) **old_price_value** - float price value, without discounts (**7.5**)
   * (string) **discount_price** - formatted discount price string (**"2,00"**)
   * (float) **discount_price_value** - float discount price value (**2**)
-  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **price_data**
+  * ([PriceContainer](https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer)) **price_data**
   * (string) **currency** - currency value from settings

@@ -75,7 +75,7 @@ Method returns float discount price value (**200**)
 
 ### getTotalPriceData()
 
-Method returns [PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer)) class object.
+Method returns [PriceContainer](https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer) class object.
 ```php
     $obList = CartPositionCollection::make([1,2,10,15]);
     echo $obList->getTotalPriceData();

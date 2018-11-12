@@ -23,7 +23,7 @@ The OrderPositionItem class is extended from [ElementItem](https://github.com/lo
   * (float) **old_total_price_value** - float order total old price value, without discounts (**31.5**)
   * (string) **discount_total_price** - formatted order total discount price string (**"5,00"**)
   * (float) **discount_total_price_value** - float order total discount price value (**5**)
-  * ([PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))) **price_data**
+  * ([PriceContainer](https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer)) **price_data**
   * (string) **currency** - currency value from settings
   * (array) **property**
   * (string) **code**
