@@ -7,6 +7,7 @@
   * **[Command list](https://github.com/lovata/oc-shopaholic-plugin/wiki/CommandList)**
   * **[Promo mechanism](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismCommon)**
   * **[Promo mechanism list](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismList)**
+  * **[PriceContainer]((https://github.com/lovata/oc-shopaholic-plugin/wiki/PriceContainer))**
 * **Payment gateways**
   * **[Integration with your custom payment gateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithCustomPaymentGateway)**
   * **[AbstractPaymentGateway class](https://github.com/lovata/oc-shopaholic-plugin/wiki/AbstractPaymentGateway)**
