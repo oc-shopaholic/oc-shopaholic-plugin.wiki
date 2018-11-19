@@ -27,6 +27,12 @@ slug = "{{ :slug }}"
 </div>
 ```
 
+"Smart URL check" adds additional URL validation. For example:
+  * Product page URL = "/women/jeans-women/floral-embroidered-skinny-high-waisted-blue-9"
+  * Go to URL = "/men/jeans-women/floral-embroidered-skinny-high-waisted-blue-9"
+  * With enabled "Smart URL check" component ProductPage returns 404 page, with disabled "Smart URL check" component ProductPage returns product page.
+> "Smart URL check" works only when you have components on page correctly connected and [ProductItem::getPageUrl](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem#getpageurlspagecode--product) method returns the correct URL to the product page.
+
 ## Plugin extension "Compare for shopaholic"
 
 **[Compare for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/CompareForShopaholic)** plugin adds methods:

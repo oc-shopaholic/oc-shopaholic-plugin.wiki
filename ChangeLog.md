@@ -1,5 +1,14 @@
 # Changelog
 
+## Updates for November, 18, 2018
+
+### Shopaholic plugin.
+
+Release version **1.19.0**
+  * Added translatable slug in Product, Brand, Category, PromoBlock models. You can enable translatable slug in "Application settings" (/backend/system/settings/update/lovata/toolbox/config)
+  * Added "Smart URL check" property in ProductPage, CategoryPage, BrandPage, PromoBlockPage components.
+> "Smart URL check" works only when you have components on page correctly connected and [ProductItem::getPageUrl](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem#getpageurlspagecode--product) method returns the correct URL to the product page.
+
 ## Updates for November, 9, 2018
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
