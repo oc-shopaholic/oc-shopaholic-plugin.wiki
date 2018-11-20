@@ -180,6 +180,18 @@ Method applies a filter by the tag ID.
     $obList = ProductCollection::make()->tag(2);
 ```
 
+## Plugin extension "Labels for shopaholic"
+
+**[Labels for Shopaholic](http://octobercms.com/plugin/lovata-labelsshopaholic)** plugin adds method:
+
+### label($iLabelID)
+  * $iLabelID - label ID
+
+Method applies a filter by the label ID.
+```php
+    $obList = ProductCollection::make()->label(2);
+```
+
 ## Plugin extension "Compare for shopaholic"
 
 **[Compare for Shopaholic](http://octobercms.com/plugin/lovata-compareshopaholic)** plugin adds method:
