@@ -1,5 +1,12 @@
 # Changelog
 
+## Updates for December, 21, 2018
+
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version 1.17.0
+  * Added shopaholic.shipping_type.get_price event. The event allows you to dynamically change the shipping price.
+
 ## Updates for November, 18, 2018
 
 ### Shopaholic plugin.

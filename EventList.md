@@ -164,6 +164,23 @@ Event::listen(\Lovata\OrdersShopaholic\Classes\Processor\OrderProcessor::EVENT_G
 });
 ```
 
+# Shipping type
+
+### **shopaholic.shipping_type.get_price**
+
+The event allows you to dynamically change the shipping price.
+
+For example:
+```php
+Event::listen(\Lovata\OrdersShopaholic\Models\ShippingType::EVENT_GET_SHIPPING_PRICE, function($obShippingType) {
+    /** @var \Lovata\OrdersShopaholic\Models\ShippingType $obShippingType */
+    //Get dynamic price from external api
+    $fPrice = ...
+    
+    return $fPrice;
+});
+```
+
 ## Promo block
 
 ### **shopaholic.promo_block.get.product.list**
