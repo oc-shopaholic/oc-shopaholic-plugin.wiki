@@ -80,6 +80,7 @@ is_hidden = 0
 [ProductPage]
 slug = "{{ :slug }}"
 slug_required = 1
+==
 
 {# Get product item #}
 {% set obProduct = ProductPage.get() %}
