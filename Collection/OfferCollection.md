@@ -37,7 +37,7 @@ The method returns the total quantity of offers.
 
 **[Filter for Shopaholic](http://octobercms.com/plugin/lovata-filtershopaholic)** plugin adds methods:
 
-### filterByPrice($fStartPrice, $fStopPrice)
+### filterByPrice($fStartPrice, $fStopPrice, $iPriceTypeID = null)
 
 Method applies a filter by range of price value from $fStartPrice to $fStopPrice.
 If $fStartPrice has empty value, then method applies a filter by range of price value from 0 to $fStopPrice.

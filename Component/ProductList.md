@@ -48,7 +48,7 @@ Get collection of products, apply filter by flag "active" and category ID + [Pag
 
     {# Render product list #}
     <div class="product-list-wrapper">
-        {% for obProduct in obProductList %}
+        {% for obProduct in arProductList %}
             <div data-id="{{ obProduct.id }}">
                 <h1>{{ obProduct.name }}</h1>
                 {% if obProduct.preview_image is not empty %}

@@ -22,6 +22,8 @@ Available sorting value:
     $obList = ProductCollection::make([1,2,10,15])->sort('price|desc');
 ```
 
+> You can apply sorting by price with using price type code. For example: 'price|desc|b2b', where b2b is code of price type.
+
 ### active()
 
 Method applies a filter to the field "active" = true  for the elements of a collection
@@ -71,7 +73,7 @@ Method applies a filter by the promo block ID.
     $obList = ProductCollection::make()->promoBlock(2);
 ```
 
-### getOfferMinPrice()/getOfferMaxPrice()
+### getOfferMinPrice($sPriceTypeCode = null)/getOfferMaxPrice($sPriceTypeCode = null)
 
 Method returns object of [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class with min/max price value
 for product collection. Method returns only active offer.
@@ -86,7 +88,7 @@ for product collection. Method returns only active offer.
 
 **[Filter for Shopaholic](http://octobercms.com/plugin/lovata-filtershopaholic)** plugin adds methods:
 
-### filterByPrice($fStartPrice, $fStopPrice)
+### filterByPrice($fStartPrice, $fStopPrice, $iPriceTypeID = null)
 
 Method applies a filter by range of offer price from $fStartPrice to $fStopPrice.
 If $fStartPrice has empty value, then method applies a filter by range of offer price from 0 to $fStopPrice.

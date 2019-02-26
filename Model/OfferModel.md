@@ -1,7 +1,8 @@
 # Offer model
 
 Offer model has **relation** with
-[Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel) model.
+Price,
+[Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel) models.
 
 **[OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)** class allows to work with a cached data array of Offer model.
 

@@ -1,5 +1,38 @@
 # Changelog
 
+## Updates for February, 27, 2019
+
+### Shopaholic plugin.
+
+Release version **1.21.0**
+  * **Added taxes. Added multicurrency.** Added price types.
+  * Added Price model. All price fields moved from Offer model to Price model.
+  * Added [Currency](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyModel) model.
+  * Added [Tax](https://github.com/lovata/oc-shopaholic-plugin/wiki/TaxModel) model.
+  * Added PriceType model.
+  * Added [CurrencyList](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyList) component.
+  * Added setActiveCurrency()/getActiveCurrency() methods in [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class.
+  * Added setActivePriceType()/getActivePriceType() methods in [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class.
+  * Added tax_price, price_without_tax, price_with_tax, tax_old_price, old_price_without_tax, old_price_with_tax, discount_price, tax_discount_price, discount_price_without_tax, discount_price_with_tax, currency_code, tax_percent, tax_list fields to [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem) class.
+  * Added [CurrencyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyCollection), [CurrencyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyItem) classes.
+  * Added [TaxCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/TaxCollection), [TaxItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/TaxItem) classes.
+  * Added $sPriceTypeCode parameter to getOfferMinPrice()/getOfferMaxPrice() methods of [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection) class.
+
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version **1.19.0**
+  * Added support of taxes in cart and orders.
+  * Added tax price fields to [CartPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionItem) class.
+  * Added tax price fields to [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem) class.
+  * Added tax price fields to [OrderPositionItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrderPositionItem) class.
+  * Added getCurrencyCode() method to [CartPositionCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CartPositionCollection) class.
+
+### [Filter for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/FilterForShopaholic) plugin.
+
+Release version **1.6.0**
+  * Updated logic of filter by price in [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection), [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection) classes, after adding taxes in main plugin.
+  * Added $iPriceTypeID parameter to filterByPrice method in [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection), [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection) classes.
+
 ## Updates for December, 21, 2018
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.

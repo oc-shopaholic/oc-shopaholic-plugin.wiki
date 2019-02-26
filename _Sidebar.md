@@ -19,6 +19,7 @@
   * [CategoryData](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryData)
   * [CategoryPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryPage)
   * [CategoryList](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryList)
+  * [CurrencyList](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyList)
   * [ProductData](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductData)
   * [ProductPage](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductPage)
   * [ProductList](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductList)
@@ -46,9 +47,11 @@
   * **Shopaholic plugin**
   * [Brand](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandModel)
   * [Category](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryModel)
+  * [Currency](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyModel)
   * [Offer](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferModel)
   * [Product](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductModel)
   * [PromoBlock](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockModel)
+  * [Tax](https://github.com/lovata/oc-shopaholic-plugin/wiki/TaxModel)
   * **Campaigns for Shopaholic**
   * [Campaign](https://github.com/lovata/oc-shopaholic-plugin/wiki/CampaignModel)
   * **Coupons for Shopaholic**
@@ -76,9 +79,11 @@
   * **Shopaholic plugin**
   * [BrandItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandItem)
   * [CategoryItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryItem)
+  * [CurrencyItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyItem)
   * [OfferItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferItem)
   * [ProductItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductItem)
   * [PromoBlockItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockItem)
+  * [TaxItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/TaxItem)
   * **Campaigns for Shopaholic**
   * [CampaignItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/CampaignItem)
   * **Coupons for Shopaholic**
@@ -107,9 +112,11 @@
   * **Shopaholic plugin**
   * [BrandCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandCollection)
   * [CategoryCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CategoryCollection)
+  * [CurrencyCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CurrencyCollection)
   * [OfferCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/OfferCollection)
   * [ProductCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ProductCollection)
   * [PromoBlockCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoBlockCollection)
+  * [TaxCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/TaxCollection)
   * **Campaigns for Shopaholic**
   * [CampaignCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/CampaignCollection)
   * **Coupons for Shopaholic**

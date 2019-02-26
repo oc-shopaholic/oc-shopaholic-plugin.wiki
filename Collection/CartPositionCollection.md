@@ -83,10 +83,18 @@ Method returns [PriceContainer](https://github.com/lovata/oc-shopaholic-plugin/w
 
 ### getCurrency()
 
-Method returns currency value from settings
+Method returns active currency symbol
 ```php
     $obList = CartPositionCollection::make([1,2,10,15]);
     echo $obList->getCurrency();
+```
+
+### getCurrencyCode()
+
+Method returns active currency code
+```php
+    $obList = CartPositionCollection::make([1,2,10,15]);
+    echo $obList->getCurrencyCode();
 ```
 
 ### getTotalQuantity()
