@@ -11,6 +11,8 @@
   * **[Integration with your custom payment gateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithCustomPaymentGateway)**
   * **[AbstractPaymentGateway class](https://github.com/lovata/oc-shopaholic-plugin/wiki/AbstractPaymentGateway)**
   * **[PaymentGatewayInterface interface](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentGatewayInterface)**
+  * **[Add custom API class for shipping type](https://github.com/lovata/oc-shopaholic-plugin/wiki/AddCustomApiShippingTypeClass)**
+  * **[Add custom restriction of shipping type](https://github.com/lovata/oc-shopaholic-plugin/wiki/AddCustomRestrictionShippingType)**
 * **Components**
   * **Shopaholic plugin**
   * [BrandData](https://github.com/lovata/oc-shopaholic-plugin/wiki/BrandData)
