@@ -11,6 +11,10 @@ The ShippingTypeItem class is extended from [ElementItem](https://github.com/lov
   * (string) **name**
   * (string) **code**
   * (string) **preview_text**
+  * (array) **property**
+  * (array) **restriction**
+  * (string) **api_class**
+  * (\Lovata\OrdersShopaholic\Interfaces\ShippingPriceProcessorInterface) **api**
   * (string) **currency**
   * (string) **currency_code**
   * (float) **tax_percent**
@@ -57,4 +61,18 @@ echo $obShippingTYpeItem->setActiveCurrency('EUR')->price;
 Method returns active currency code
 ```php
 echo $obShippingTYpeItem->getActiveCurrency();
+```
+
+### getProperty($sField)
+
+Method returns value from property array
+```php
+echo $obShippingTYpeItem->getProperty('api_key');
+```
+
+### isAvailable($arData = [])
+
+Method returns true, if shipping types are approved via restrictions.
+```php
+    $obShippingTypeItem->isAvailable(['state' => 'NY']);
 ```

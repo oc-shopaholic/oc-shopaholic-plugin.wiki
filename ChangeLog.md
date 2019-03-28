@@ -1,5 +1,20 @@
 # Changelog
 
+## Updates for March, 28, 2019
+
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version **1.19.0**
+  * Added ability to add multiple identical offers, but with different set of properties. 
+  * Added ability to create restrictions for shipping types.
+  * Added restrictions of shipping types by position total price.
+  * Added ability to save data in cart object. Saved data will be automatically transferred in Order object. For example, for the checkout page, divided into steps. Added method onSaveData() in [Cart](https://github.com/lovata/oc-shopaholic-plugin/wiki/Cart) component.
+  * Added ability to delete cart positions by ID.
+  * Added **property**, **restriction**, **api_class**, **api** fields to [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem) class.
+  * Added getProperty(), isAvailable() methods to [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem) class.
+  * Shipping types and payment methods menu items moved to settings menu.
+  * Added available() method to [ShippingTypeCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeCollection) class.
+
 ## Updates for February, 27, 2019
 
 ### Shopaholic plugin.

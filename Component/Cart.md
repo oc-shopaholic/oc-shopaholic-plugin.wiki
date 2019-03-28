@@ -74,6 +74,22 @@ $.request('Cart::onRemove', {
 });
 ```
 
+```javascript
+
+//Prepare array with position ID
+var data = {
+    'cart': [2,10],
+    'type': 'position',
+    'shipping_type_id': 4
+};
+
+//Send ajax request and update cart items
+$.request('Cart::onRemove', {
+    'data': data,
+    'update': {'cart-items': '.cart-item-wrapper'}
+});
+```
+
 ### onClear()
 
 Method removes all offers from cart.
@@ -85,6 +101,27 @@ Method removes all offers from cart.
 $.request('Cart::onClear', {
     'data': data,
     'update': {'cart-items': '.cart-item-wrapper'}
+});
+```
+
+### onSaveData()
+
+Method save data in cart object. For example, for the checkout page, divided into steps.
+```javascript
+
+//Prepare array with position ID
+var data = {
+    'user': {'email': 'test@test.com'},
+    'property': {'comment': 'User comment ...'},
+    'billing_address': {...},
+    'shipping_address': {...},
+    'shipping_type_id': 2,
+    'payment_method_id': 3
+};
+
+//Send ajax request and update cart items
+$.request('Cart::onSaveData', {
+    'data': data
 });
 ```
 
