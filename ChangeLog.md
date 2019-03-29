@@ -1,6 +1,6 @@
 # Changelog
 
-## Updates for March, 28, 2019
+## Updates for March, 29, 2019
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
 
@@ -14,6 +14,13 @@ Release version **1.19.0**
   * Added getProperty(), isAvailable() methods to [ShippingTypeItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeItem) class.
   * Shipping types and payment methods menu items moved to settings menu.
   * Added available() method to [ShippingTypeCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/ShippingTypeCollection) class.
+
+### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.
+
+Release version **1.8.0**
+  * Added "global" flag to PropertySet model.
+  * Added "Inherit property sets" to Category model.
+  * Added setting "Enable for categories inheriting property sets from parent categories".
 
 ## Updates for February, 27, 2019
 
