@@ -74,17 +74,21 @@ $.request('Cart::onRemove', {
 });
 ```
 
+### onRestore()
+
+Method restores cart positions by ID.
+**Example:**
+
 ```javascript
 
-//Prepare array with position ID
+//Prepare array with cart position ID
 var data = {
     'cart': [2,10],
-    'type': 'position',
     'shipping_type_id': 4
 };
 
 //Send ajax request and update cart items
-$.request('Cart::onRemove', {
+$.request('Cart::onRestore', {
     'data': data,
     'update': {'cart-items': '.cart-item-wrapper'}
 });

@@ -1,5 +1,12 @@
 # Changelog
 
+## Updates for April, 9, 2019
+
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version **1.21.0**
+  * Added **"onRestore"** method to [Cart](https://github.com/lovata/oc-shopaholic-plugin/wiki/Cart) component.
+
 ## Updates for March, 29, 2019
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
