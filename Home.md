@@ -15,6 +15,7 @@ Let's start getting acquainted with [Shopaholic](http://octobercms.com/plugin/lo
   * **[Promo mechanism](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismCommon)**
   * **[Promo mechanism list](https://github.com/lovata/oc-shopaholic-plugin/wiki/PromoMechanismList)**
   * **[Add custom API class for shipping type](https://github.com/lovata/oc-shopaholic-plugin/wiki/AddCustomApiShippingTypeClass)**
+  * **[Add custom restriction of payment method](https://github.com/lovata/oc-shopaholic-plugin/wiki/AddCustomRestrictionPaymentMethod)**
   * **[Add custom restriction of shipping type](https://github.com/lovata/oc-shopaholic-plugin/wiki/AddCustomRestrictionShippingType)**
 * **Payment gateways**
   * **[Integration with your custom payment gateway](https://github.com/lovata/oc-shopaholic-plugin/wiki/IntegrationWithCustomPaymentGateway)**
