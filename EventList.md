@@ -100,6 +100,17 @@ Event::listen(\Lovata\OrdersShopaholic\Classes\Processor\OrderProcessor::EVENT_O
 });
 ```
 
+### **shopaholic.order_position.created**
+
+The event is generated after new order position is created through MakeOrder component.
+
+For example:
+```php
+Event::listen(\Lovata\OrdersShopaholic\Classes\Processor\OrderProcessor::EVENT_ORDER_POSITION_CREATED, function($obCartPositionItem, $obOrderPosition) {
+    ...
+});
+```
+
 ### **shopaholic.order.get_redirect_url**
 
 The event can be used to generate the URL for redirecting the user after creating an order.

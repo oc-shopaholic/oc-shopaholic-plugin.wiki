@@ -11,3 +11,10 @@ The PaymentMethodItem class is extended from [ElementItem](https://github.com/lo
   * (string) **name**
   * (string) **code**
   * (string) **preview_text**
+
+### isAvailable($arData = [])
+
+Method returns true, if payment method are approved via restrictions.
+```php
+    $obPaymentMethodItem->isAvailable(['state' => 'NY']);
+```

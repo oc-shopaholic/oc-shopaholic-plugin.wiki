@@ -1,5 +1,16 @@
 # Changelog
 
+## Updates for May, 10, 2019
+
+### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
+
+Release version **1.22.0**
+  * Added event 'shopaholic.order_position.created'.
+  * Added ability to create restrictions for payment methods.
+  * Added restrictions of payment methods by position total price and active shipping type.
+  * Added isAvailable() method to [PaymentMethodItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodItem) class.
+  * Added available() method to [PaymentMethodCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/PaymentMethodCollection) class.
+
 ## Updates for April, 9, 2019
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.
