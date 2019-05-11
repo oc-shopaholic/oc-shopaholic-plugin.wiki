@@ -236,3 +236,35 @@ slug = "{{ :slug }}"
     <div>in wish list</div>
 {% endif %}
 ```
+
+## Plugin extension "Labels for Shopaholic"
+
+**[Labels for Shopaholic](http://octobercms.com/plugin/lovata-labelsshopaholic)** plugin adds fields:
+  * ([LabelCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/LabelCollection)) **label**
+  
+"label" field in ProductItem object returns [LabelCollection](https://github.com/lovata/oc-shopaholic-plugin/wiki/LabelCollection)
+object with labels of the product.
+
+**Example: render label list on product page**
+
+```twig
+[ProductPage]
+slug = "{{ :slug }}"
+==
+
+{# Get product item #}s
+{% set obProduct = ProductPage.get() %}
+<div data-id="{{ obProduct.id }}">
+    <h1>{{ obProduct.name }}</h1>
+    
+    {# Get list of labels #}
+    {% set obLabelList = obProduct.label.active().sort() %}
+    {% if obLabelList.isNotEmpty() == true %}
+        <ul>
+            {% for obLabel in obLabelList %}
+                <li>{{ obLabel.name }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</div>
+```
