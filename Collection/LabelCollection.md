@@ -31,3 +31,10 @@ Method applies a filter by the product ID.
 ```php
     $obList = LabelCollection::make()->product(2);
 ```
+
+### getByCode($sCode)
+
+Method return [LabelItem](https://github.com/lovata/oc-shopaholic-plugin/wiki/LabelItem) class object with code value == $sCode.
+```php
+    $obItem = LabelCollection::make([1,2,10,15])->getByCode('new');
+``` 
