@@ -1,5 +1,19 @@
 # Changelog
 
+## Updates for May, 29, 2019
+
+### Shopaholic plugin.
+
+Release version **1.22.0**
+  * Added customizable import from xml file.
+  * Added **"shopaholic:import_from_xml"** and **"shopaholic:preconfigure_import_from_xml"** commands.
+  * Added widgets to manually start import from XML and CSV files.
+
+### [Properties for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/PropertiesForShopaholic) plugin.
+
+Release version **1.9.0**
+  * Added customizable import from xml file.
+
 ## Updates for May, 10, 2019
 
 ### [Orders for Shopaholic](https://github.com/lovata/oc-shopaholic-plugin/wiki/OrdersForShopaholic) plugin.

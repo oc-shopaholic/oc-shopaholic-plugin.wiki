@@ -19,7 +19,7 @@ Component allows you to render of custom filter panel for different site pages. 
 [ProductList]
 ==
 
-{# Get product list collection#}
+{# Get product list collection #}
 {% set obProductList = ProductList.make().active() %}
 
 {# Get products proeprty list for property sets with code 'main', enabled how filters #}

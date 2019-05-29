@@ -9,6 +9,20 @@ Command runs migrations that affect integrity of  database.
 php artisan shopaholic:check.table.integrity
 ```
 
+### **shopaholic:import_from_xml**
+
+Command stars import from XML files.
+```bash
+php artisan shopaholic:import_from_xml --import=brand,category,property,product,offer,price
+```
+
+### **shopaholic:preconfigure_import_from_xml**
+
+Command fills settings for import from XML files.
+```bash
+php artisan shopaholic:preconfigure_import_from_xml
+```
+
 ## **[Orders for Shopaholic](http://octobercms.com/plugin/lovata-ordersshopaholic)** plugin
 
 ### **shopaholic:order.send_manager_notification**

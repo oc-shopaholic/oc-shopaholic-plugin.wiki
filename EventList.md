@@ -283,7 +283,7 @@ Event::listen(\Lovata\OmnipayShopaholic\Classes\Helper\PaymentGateway::EVENT_GET
 });
 ```
 
-### **sshopaholic.payment_method.omnipay.gateway.card_data**
+### **shopaholic.payment_method.omnipay.gateway.card_data**
 
 Event allows you to change card data that will be sent to omnipay payment gateway.
 
