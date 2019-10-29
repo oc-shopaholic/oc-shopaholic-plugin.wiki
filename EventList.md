@@ -1,18 +1,5 @@
 # Event list
 
-## Currency
-
-### **shopaholic.currency.get_active_value**
-
-The event allows you to set active currency value
-
-For example:
-```php
-Event::listen(\Lovata\Shopaholic\Classes\Helper\CurrencyHelper::EVENT_GET_ACTIVE_CURRENCY_VALUE, function() {
-    return 'BYN';
-});
-```
-
 ## Product
 
 ### **shopaholic.sorting.get.list**
