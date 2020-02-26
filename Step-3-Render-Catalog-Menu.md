@@ -1,4 +1,4 @@
-1{% set obCategory = CategoryPage . get () %}   
+{% set obCategory = CategoryPage . get () %}   
 
 {% set obProductList = ProductList . сделать (). sort ( ProductList . getSorting ()). активный (). категория ( obCategory . id ) %} {%, если obProductList . isNotEmpty () %} < div class = "product-list-wrapper" > {% для obProduct в obProductList %} < div data - id =   
   
@@ -11,4 +11,4 @@
                 
                 
             
-        {% endfor %} </ div > {% endif %} 
+        {% endfor %} </ div > {% endif %}
